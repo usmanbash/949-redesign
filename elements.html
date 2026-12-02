@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Elements · 949 Racing + SuperMiata</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="dc-static.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Barlow+Condensed:wght@500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Montserrat:wght@400;500;600&amp;display=swap">
+<style>
+html,body{overflow-x:hidden;margin:0;padding:0}x-dc{display:block;margin:0;padding:0}
+body{margin:0;background:#FFFFFF;color:#0E0F11;font-family:'Montserrat',system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.anton{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1}
+.cond{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.mono{font-family:'JetBrains Mono',ui-monospace,monospace;text-transform:uppercase;letter-spacing:.06em}
+.ico{width:44px;height:44px;display:flex;align-items:center;justify-content:center}
+.wrap{padding:0 var(--gut)}
+.nav a{display:flex;align-items:center;height:72px;font-size:16px}
+.tile:hover img{transform:scale(1.03)}
+.tile img{transition:transform .5s}
+.tw{display:inline-grid;vertical-align:bottom}
+.tw-w{grid-area:1/1;white-space:nowrap;overflow:hidden;width:0;opacity:0;border-right:.06em solid #FC4F00;padding-right:.04em;animation:tw-type 12s steps(14,end) infinite}
+@keyframes tw-type{0%{width:0;opacity:1}9%{width:100%;opacity:1}21%{width:100%;opacity:1}24.9%{width:0;opacity:1}25%,100%{width:0;opacity:0}}
+.tw-sr{position:absolute;left:-9999px}
+@media (prefers-reduced-motion:reduce){.tw-w{animation:none}.tw-w:first-child{width:auto;opacity:1}}
+.mq{animation:mq 40s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.pl-i{display:flex;align-items:baseline;gap:14px;background:none;border:0;padding:4px 0;cursor:pointer;text-align:left;font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:60px;line-height:1.05;transition:color .2s}
+.wild img{transition:transform .6s}.wild a:hover img{transform:scale(1.04)}
+@media (prefers-reduced-motion:reduce){.mq{animation:none}}
+.gx{position:relative;display:block;overflow:hidden;background:#F6F5F1;aspect-ratio:16/10}
+.gx img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05);opacity:.9;transform:scale(1);transition:filter .9s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),opacity .9s}
+.gx:hover img{filter:grayscale(0);opacity:1;transform:scale(1.05)}
+.gx::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.35),rgba(14,15,17,0) 40%);pointer-events:none}
+.gx .gl{position:absolute;z-index:1;color:#fff;left:24px;bottom:20px;display:flex;flex-direction:column;gap:4px;transform:translateY(6px);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.gx .gn{font-size:12px;color:#EDE9DF;opacity:0;transition:opacity .8s}
+.gx:hover .gl{transform:none}.gx:hover .gn{opacity:1}
+@media (prefers-reduced-motion:reduce){.gx img,.gx .gl,.gx .gn{transition:none}}
+.sp-i{position:relative;display:flex;align-items:center;gap:14px;width:100%;background:none;border:0;border-bottom:1px solid #E2DED4;padding:12px 0;cursor:pointer;text-align:left;font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:32px;line-height:1;transition:color .5s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}
+.sp-i .ar{font-family:'Montserrat',sans-serif;font-size:20px;margin-left:auto;transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.sp-l{position:absolute;inset:12% 14% 18%;width:72%;height:70%;object-fit:contain;transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform 1.1s cubic-bezier(.2,.8,.2,1),filter .9s}
+.sp-w{position:absolute;left:-2%;top:6%;font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:120px;line-height:1;color:transparent;-webkit-text-stroke:1px #C9CBC9;white-space:nowrap;transition:opacity .8s,transform 1.1s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.sp-i,.sp-l,.sp-w,.sp-i .ar{transition:none}}
+.duo a{position:relative;display:block;overflow:hidden;aspect-ratio:1/1}
+.duo img{position:absolute;inset:0;width:100%;height:100%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1),filter .9s}
+.duo a:hover img{transform:none}
+.duo img.gs{filter:grayscale(1)}.duo a:hover img.gs{filter:none}
+.duo .dl{position:absolute;left:40px;bottom:36px;right:40px;display:flex;justify-content:space-between;align-items:flex-end;color:#EDE9DF}
+.kb{animation:kb 18s ease-in-out infinite alternate}@keyframes kb{from{transform:scale(1.02) translateX(0)}to{transform:scale(1.12) translateX(-2%)}}
+@media (prefers-reduced-motion:reduce){.kb{animation:none}}
+.eb{display:inline-flex;align-items:center;gap:12px;font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:16px;color:#FC4F00}.eb::before{content:"";width:56px;height:2px;background:#FC4F00;flex:none}
+.xp-t{background:none;border:0;cursor:pointer;font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-size:28px;letter-spacing:.04em;padding:0 32px 12px;transition:color .4s}
+.xp-s{background:none;border:0;cursor:pointer;font-size:15px;padding:6px 0;transition:color .3s}
+.xp-img{position:absolute;inset:0;margin:auto;max-width:62%;max-height:100%;object-fit:contain;mix-blend-mode:multiply;transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.xp-ar{position:absolute;top:50%;transform:translateY(-50%);width:64px;height:64px;display:flex;align-items:center;justify-content:center;background:none;border:0;cursor:pointer;color:#0E0F11}
+.xp-ar:focus-visible{outline:2px solid #0E0F11}
+@media (prefers-reduced-motion:reduce){.xp-img{transition:none}}
+.jb{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:50px;padding:0 30px;box-sizing:border-box;font-family:Montserrat,system-ui,sans-serif;font-size:16px;font-weight:500;border:0;cursor:pointer;clip-path:polygon(0 0,100% 0,100% 68%,calc(100% - 16px) 100%,0 100%);transition:transform .4s cubic-bezier(.2,.8,.2,1),filter .3s}
+.jb:hover{filter:brightness(1.08)}.jb:hover svg{transform:translateX(3px)}.jb svg{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.jb-l{background:#fff;color:#0E0F11}.jb-d{background:#0E0F11;color:#EDE9DF}.jb-o{background:#FC4F00;color:#0E0F11}
+.ja{background:none;border:0;cursor:pointer;color:inherit;padding:0;display:flex;align-items:center;justify-content:center;width:48px;height:48px}
+.jb{position:relative}.jb-g{background:transparent;color:#EDE9DF;box-shadow:inset 0 0 0 1px #EDE9DF}.jb-g::after{content:"";position:absolute;right:-3.3px;bottom:7px;width:23px;height:2px;background:#EDE9DF;transform:rotate(-45deg)}.jb-g:hover{background:rgba(237,233,223,.1)}
+.sp-i::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:#FC4F00;transform:scaleX(0);transform-origin:left center;transition:transform .7s cubic-bezier(.2,.8,.2,1)}.sp-i:hover::after,.sp-i[data-on="true"]::after{transform:scaleX(1)}
+@media (prefers-reduced-motion:reduce){.sp-i::after{transition:none}}
+.duo .dh{display:inline-block;background:linear-gradient(90deg,#FC4F00 0 50%,#EDE9DF 50% 100%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;transition:background-position .9s cubic-bezier(.2,.8,.2,1)}.duo a:hover .dh,.duo a:focus-visible .dh{background-position:0 0}
+.jb-n{clip-path:none}.jb-n.jb-g::after{display:none}
+/* ---- hover states (homepage) ---- */
+a,button{transition:color .3s,border-color .3s,opacity .3s,background-color .3s}
+header nav a:hover{color:#FC4F00}
+header .ico:hover,header a.ico:hover{opacity:.6}
+a.cond[style*="border-bottom"]:hover{color:#FC4F00;border-color:#FC4F00 !important}
+section[aria-labelledby="gen"] a.tile img{transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+section[aria-labelledby="gen"] a.tile:hover img{opacity:.85;transform:scale(1.03)}
+section[aria-labelledby="gen"] a.tile:hover .cond{color:#FC4F00}
+section[aria-labelledby="best"] li .cb{transition:none}
+section[aria-labelledby="best"] li .cb,section[aria-labelledby="best"] li .cb:hover{transform:none;box-shadow:none;border-color:#E4E4E4}
+section[aria-labelledby="best"] li a img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+section[aria-labelledby="best"] li .cb:hover img{transform:none}
+/* folded bottom-right corner, same cut as the buttons */
+section[aria-labelledby="best"] li .cb{position:relative;clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%)}
+section[aria-labelledby="best"] li .cb::after{content:"";position:absolute;right:-5px;bottom:11.5px;width:34px;height:1px;background:#E4E4E4;transform:rotate(-45deg);pointer-events:none}
+section[aria-labelledby="best"] li .cb a[href]:not(.qk-bar):hover{color:#FC4F00}
+section[aria-labelledby="press"] img{transition:opacity .3s}
+section[aria-labelledby="press"] li:hover img{opacity:1 !important}
+section[aria-labelledby="press"] li{transition:background-color .3s}section[aria-labelledby="press"] li:hover{background:#F6F5F1}
+section[aria-label="Find my part"] span.cond[style*="border:1px"]:hover{border-color:#EDE9DF !important;cursor:pointer}
+section[aria-label="Find my part"] label:hover{background:#1a1c1f;cursor:pointer}
+section[aria-label="Find my part"] a.cond:hover{background:#fff !important}
+.xp-t:hover,.xp-s:hover{color:#53585B !important}
+.xp-t[aria-selected="true"]:hover,.xp-s[aria-selected="true"]:hover{color:#0E0F11 !important}
+.ja svg{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.ja[aria-label^="Next"]:hover svg{transform:translateX(4px)}.ja[aria-label^="Previous"]:hover svg{transform:translateX(-4px)}
+.wild a img{transition:filter .8s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}.wild a:hover img{filter:grayscale(0) contrast(1) !important}
+section[aria-labelledby="wild"] a[aria-label]:hover{background:#FC4F00 !important}
+.sp-i:hover{color:#53585B}
+footer a:hover{color:#FC4F00}
+section[aria-label="949 Racing video"] button:hover{background:rgba(237,233,223,.2) !important}
+.hs{position:absolute;inset:0;transition:opacity 1s cubic-bezier(.2,.8,.2,1)}.hs .hs-c{transition:transform 1s cubic-bezier(.2,.8,.2,1),opacity 1s}.hs-img{transition:transform 6s ease-out}
+.fq-b{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:none;border:0;padding:22px 0;cursor:pointer;text-align:left;font-family:'Montserrat',system-ui,sans-serif;font-weight:600;color:#0E0F11}
+.fq-b:hover{color:#FC4F00}.fq-i{flex:none;width:28px;height:28px;display:flex;align-items:center;justify-content:center;border:1px solid #C9CBC9;border-radius:50%;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.fq-p{display:grid;transition:grid-template-rows .5s cubic-bezier(.2,.8,.2,1),opacity .4s}.fq-p>div{overflow:hidden}
+.cb{transition:none}
+.sb-t{background:linear-gradient(#FC4F00,#FC4F00) left bottom / 0 3px no-repeat;border:0;cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;padding:2px 0 6px;transition:color .3s,background-size .5s cubic-bezier(.2,.8,.2,1)}.sb-t[aria-selected="true"]{background-size:100% 3px}.sb-t:hover{color:#53585B}.sb-t[aria-selected="true"]:hover{color:#0E0F11}
+.sb-card{position:relative;display:block;flex:none;overflow:hidden;background:#0E0F11;color:#fff}
+.sb-card img{position:absolute;inset:0;width:100%;height:100%;transition:transform .9s cubic-bezier(.2,.8,.2,1)}.sb-card:hover img{transform:scale(1.04)}
+.sb-lab{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+
+/* ---- top bar switch: dark (default) / white announcement + header ---- */
+.nav-sw{display:flex;align-items:center;gap:8px;background:none;border:0;color:inherit;cursor:pointer;padding:0 14px 0 0;margin-right:6px;border-right:1px solid rgba(140,146,146,.4);height:24px}
+.nav-sw-t{position:relative;width:34px;height:18px;border-radius:999px;background:#53585B;transition:background .3s}
+.nav-sw-k{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#EDE9DF;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s}
+.nav-sw[aria-checked="true"] .nav-sw-t{background:#0E0F11}.nav-sw[aria-checked="true"] .nav-sw-k{transform:translateX(16px);background:#FFFFFF}
+.nav-sw-l{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#8C9292;min-width:34px;text-align:left}
+.ann-sw{border-right:0;margin:0 14px 0 0;padding:0;height:22px}.ann-sw .nav-sw-l{font-size:11px}
+.nav-sw:focus-visible{outline:2px solid #FC4F00;outline-offset:3px}
+.hw-d svg{transition:transform .8s cubic-bezier(.2,.8,.2,1)}.hw-d[aria-current="true"] svg{transform:rotate(360deg);stroke-width:2.6;width:28px;height:28px}.hw-d:hover{color:#FC4F00 !important}.hw-d:focus-visible{outline:2px solid #FC4F00;outline-offset:-4px}
+/* ---- colour options: small accordion, stays on screen ---- */
+.sty-p{position:fixed;left:20px;bottom:20px;z-index:200;background:#0E0F11;color:#EDE9DF;box-shadow:0 12px 32px rgba(14,15,17,.3);font-family:'Barlow Condensed','Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.06em;max-width:calc(100% - 24px);box-sizing:border-box}
+.sty-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:40px;padding:0 12px;border:0;background:none;color:inherit;font:inherit;font-size:12px;font-weight:600;cursor:pointer}
+.sty-hd svg{transition:transform .25s}.sty-hd[aria-expanded="true"] svg{transform:rotate(180deg)}
+.sty-hd:focus-visible{outline:2px solid #FC4F00;outline-offset:-2px}
+.sty-b{display:flex;flex-direction:column;gap:8px;padding:0 12px 12px}
+.sty-r{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;font-weight:600}
+.sty-s{display:flex;border:1px solid #53585B}
+.sty-s button{font:inherit;letter-spacing:inherit;text-transform:inherit;font-size:11px;min-width:50px;min-height:30px;padding:4px 8px;border:0;background:none;color:#C9CBC9;cursor:pointer}
+.sty-s button[aria-pressed="true"]{background:#EDE9DF;color:#0E0F11}
+.sty-s button:focus-visible{outline:2px solid #FC4F00;outline-offset:-2px}
+[data-bg="cream"]{background:#F6F5F1 !important}[data-bg="cream"] .bg-w,[data-bg="cream"] section[style*="background:#FFFFFF"],[data-bg="cream"] section[style*="background: rgb(255, 255, 255)"]{background:#F6F5F1 !important}
+[aria-label="Announcements"],x-dc header{transition:background-color .35s,color .35s}
+[data-ann="light"]{background:#FFFFFF !important;color:#0E0F11 !important;border-bottom:1px solid #E4E4E4}
+[data-nav="light"] header{background:#FFFFFF !important;color:#0E0F11 !important;border-top-color:#FFFFFF !important;border-bottom:1px solid #E4E4E4}
+/* cream site: the light announcement bar and light nav follow it */
+[data-bg="cream"] [data-ann="light"]{background:#F6F5F1 !important;border-bottom-color:#E2DED4}
+[data-bg="cream"][data-nav="light"] header{background:#F6F5F1 !important;border-top-color:#F6F5F1 !important;border-bottom-color:#E2DED4}
+[data-nav="light"] header > span:first-child img{filter:invert(1) hue-rotate(180deg)}
+[data-nav="light"] header nav a{color:#0E0F11 !important}
+[data-nav="light"] header nav[aria-label="Brand"] a:not([aria-current]){color:#8C9292 !important}
+[data-nav="light"] header span[style*="background:#53585B"]{background:#C9CBC9 !important}
+
+/* ---- quick add (Criquet-style) ---- */
+.qk-bar{position:absolute;left:12px;right:12px;bottom:12px;height:48px;display:flex;align-items:center;justify-content:center;border:0;background:#0E0F11;color:#fff;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:16px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .4s cubic-bezier(.2,.8,.2,1),background .25s,color .25s}
+.qk:hover .qk-bar,.qk-bar:focus-visible{opacity:1;transform:none}.qk-bar:hover{background:#FC4F00;color:#0E0F11}
+.qk-pan{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;max-height:calc(100% - 24px);overflow-y:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;padding:12px;background:#0E0F11;color:#fff;animation:qkIn .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes qkIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.qk-hd{display:flex;align-items:center;gap:6px}
+.qk-h{flex:1;min-width:0;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.qk-n{font-family:'JetBrains Mono',monospace;font-size:11px;color:#8C9292}
+.qk-ic{width:26px;height:26px;flex:none;border:0;background:none;color:#fff;font-size:18px;line-height:1;cursor:pointer;padding:0}.qk-ic:hover{color:#FC4F00}
+.qk-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px}
+.qk-v{display:flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:0 6px;background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;font:600 13px Montserrat,system-ui,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.qk-v:hover{background:#fff;color:#0E0F11}.qk-v[data-out="true"]{opacity:.35;text-decoration:line-through;cursor:not-allowed}.qk-v[data-out="true"]:hover{background:transparent;color:#fff}
+.qk-sw{width:16px;height:16px;border-radius:50%;border:0;padding:0;cursor:pointer;transition:transform .2s}.qk-sw:hover{transform:scale(1.15)}
+.qa-toast{position:absolute;top:24px;right:var(--gut);z-index:21;display:flex;align-items:center;gap:12px;width:380px;padding:14px 16px;background:#0E0F11;color:#EDE9DF;font-size:13px;line-height:1.4;box-shadow:0 16px 40px rgba(0,0,0,.25);animation:qkIn .35s cubic-bezier(.2,.8,.2,1)}
+
+/* ---- find my part (live selects over the styled labels) ---- */
+.fp-l{position:relative;cursor:pointer}.fp-l:hover .fp-v{color:#FC4F00}
+.fp-sel{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.fp-l:focus-within{outline:2px solid #FC4F00;outline-offset:-2px}
+.fp-c{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.02em;background:transparent;color:#EDE9DF;border:1px solid #53585B;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.fp-c:hover{border-color:#EDE9DF}
+
+/* ---- why shop with us (calm, Apex Wheels style), aligned to the 64px page gutter ---- */
+section[aria-label="Why shop with us"] .vs-i:first-child{border-left:0}
+.vs-i{display:flex;align-items:center;gap:14px;padding:6px 24px;color:#0E0F11;text-decoration:none;border-left:1px solid #E4E4E4}
+.vs-i:first-child{border-left:0;padding-left:0}.vs-i:last-child{padding-right:0}
+.vs-ic{display:flex;flex:none;color:#0E0F11;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.vs-t{display:block;font-size:15px;font-weight:600;line-height:1.25}
+.vs-s{display:block;font-size:13px;color:#53585B;line-height:1.4}
+.vs-i:hover .vs-ic{transform:translateY(-2px)}.vs-i:hover .vs-t{text-decoration:underline;text-underline-offset:3px}
+
+/* ---- mega menu (from V2) ---- */
+.mm-tab{display:flex;align-items:center;white-space:nowrap;height:56px;background:none;border:0;padding:0;cursor:pointer;color:#C9CBC9;font-size:14px;transition:color .2s}
+.mm-tab:hover{color:#FC4F00}
+.mm-brand{white-space:nowrap;background:none;border:0;padding:0;cursor:pointer;font-size:12px}.mm-brand:hover{color:#FC4F00 !important}
+.mm-pan{position:absolute;left:0;right:0;top:56px;z-index:60;max-height:calc(100vh - 96px);overflow-y:auto;box-sizing:border-box;padding:28px var(--gut) 28px;background:#EDE9DF;color:#0E0F11;box-shadow:0 30px 60px rgba(14,15,17,.28);animation:mmIn .25s cubic-bezier(.2,.8,.2,1);text-align:left}
+@keyframes mmIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.v1-card{display:flex;flex-direction:column;position:relative;overflow:hidden;aspect-ratio:21/9;color:#fff}.v1-card img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.v1-card:hover img{transform:scale(1.04)}
+.mm-sty{display:flex;align-items:center;height:24px;margin-right:14px;border:1px solid rgba(140,146,146,.5)}
+.mm-sty button{height:100%;padding:0 10px;border:0;background:none;color:#8C9292;cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.mm-sty button[aria-pressed="true"]{background:#EDE9DF;color:#0E0F11}
+[data-nav="light"] .mm-sty button[aria-pressed="true"]{background:#0E0F11;color:#fff}
+.mm-fc{display:flex;flex-direction:column;position:relative;overflow:hidden;height:380px;background:#0E0F11;color:#fff}.mm-fc-img{display:block;position:relative;aspect-ratio:16/10;overflow:hidden}.mm-fc:hover .mm-fc-img img{transform:scale(1.04)}.mm-fc-img img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.mm-fc img{transition:opacity .35s}
+.mm-x{position:absolute;top:10px;right:14px;width:36px;height:36px;border:0;background:none;cursor:pointer;font-size:22px;color:#53585B}.mm-x:hover{color:#FC4F00}
+.mm-lnk{display:block;font-size:14px;line-height:1.3;padding:6px 0;color:#53585B;background:none;-webkit-tap-highlight-color:transparent}.mm-lnk{transition:color .15s,transform .2s}.mm-lnk:hover{color:#FC4F00;background:none;transform:translateX(3px)}.mm-pan a:focus:not(:focus-visible),.mm-pan button:focus:not(:focus-visible){outline:none}
+.mm-ttl{display:block;font-size:13px;color:#0E0F11;padding-bottom:10px;margin-bottom:6px;border-bottom:1px solid #C9CBC9}
+.mm-foot{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:24px;padding-top:16px;border-top:1px solid #C9CBC9}.mm-foot a{font-size:14px}
+[data-nav="light"] header .mm-tab{color:#0E0F11}[data-nav="light"] header .mm-tab:hover{color:#FC4F00}
+[data-nav="light"] header .mm-brand[aria-pressed="true"]{color:#0E0F11 !important}[data-nav="light"] header .mm-brand[aria-pressed="false"]{color:#8C9292 !important}[data-nav="light"] header .mm-brand:hover{color:#FC4F00 !important}
+
+/* ---- announcement: wheel + message roll in together from the left, stop in the center, hold 5s, next ---- */
+.ann-w{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;height:100%;box-sizing:border-box;padding:0 var(--gut)}
+.ann-g{flex:1;justify-content:center}
+.ann-ar{width:24px !important;justify-content:flex-start !important}.ann-ar[aria-label^="Next"]{justify-content:flex-end !important}.ann-ar[aria-label^="Previous"] svg{margin-left:-12px}.ann-ar[aria-label^="Next"] svg{margin-right:3px}.ann-ar svg{flex:none;width:16px;height:16px}
+.ann-ar{display:flex;align-items:center;justify-content:center;width:28px;height:28px;flex:none;border:0;background:none;color:inherit;cursor:pointer;opacity:.7;transition:opacity .2s,transform .2s;position:relative;z-index:2}
+.ann-ar:hover{opacity:1;color:#FC4F00}.ann-ar[aria-label^="Next"]:hover{transform:translateX(2px)}.ann-ar[aria-label^="Previous"]:hover{transform:translateX(-2px)}
+.ann-g{display:flex;align-items:center;gap:10px;min-width:0;white-space:nowrap}
+.ann-t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ann-wheel{display:block;flex:none;color:#C9CBC9}
+.ann-smoke{position:relative;width:0;height:14px;flex:none}
+.ann-smoke i{position:absolute;right:-23px;top:100%;width:12px;height:12px;margin-top:-8px;border-radius:50%;background:radial-gradient(circle,rgba(201,203,201,.6),rgba(201,203,201,0) 70%);opacity:0;animation:annPuff .5s linear infinite}
+.ann-smoke i:nth-child(2){animation-delay:.12s}.ann-smoke i:nth-child(3){animation-delay:.25s}.ann-smoke i:nth-child(4){animation-delay:.37s}
+@keyframes annPuff{from{transform:translate(0,0) scale(.4);opacity:.9}to{transform:translate(-40px,-12px) scale(2.1);opacity:0}}
+/* A/B copies so each new message restarts the motion */
+.ann-inA{animation:annInA 1.3s cubic-bezier(.2,.7,.2,1) both}.ann-inB{animation:annInB 1.3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes annInA{from{transform:translateX(-55vw)}to{transform:none}}@keyframes annInB{from{transform:translateX(-55vw)}to{transform:none}}
+.ann-inA .ann-wheel{animation:annSpinA 1.3s cubic-bezier(.2,.7,.2,1) both}.ann-inB .ann-wheel{animation:annSpinB 1.3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes annSpinA{from{transform:rotate(-1440deg)}to{transform:none}}@keyframes annSpinB{from{transform:rotate(-1440deg)}to{transform:none}}
+.ann-inA .ann-smoke{animation:annSmokeA 1.6s ease-out both}.ann-inB .ann-smoke{animation:annSmokeB 1.6s ease-out both}
+@keyframes annSmokeA{0%,70%{opacity:1}100%{opacity:0}}@keyframes annSmokeB{0%,70%{opacity:1}100%{opacity:0}}
+[data-ann="light"] .ann-wheel{color:#53585B}[data-ann="light"] .ann-smoke i{background:radial-gradient(circle,rgba(83,88,91,.35),rgba(83,88,91,0) 70%)}
+@media (prefers-reduced-motion:reduce){.ann-inA,.ann-inB,.ann-inA .ann-wheel,.ann-inB .ann-wheel{animation:none}.ann-smoke{display:none}}
+
+.vid-b{transition:background .25s,border-color .25s}.vid-b:hover{background:#FC4F00 !important;border-color:#FC4F00 !important;color:#0E0F11 !important}
+
+/* ---- mega menu left list: 1 column, 2 columns only on short screens ---- */
+.mm-sb{min-height:380px;align-items:start}
+.mm-gl{display:grid;grid-template-columns:minmax(0,1fr);column-gap:20px}
+/* ---- phone menu (from V2): full-screen drawer, drill down one level at a time ---- */
+.pm{position:fixed;inset:0;z-index:150;background:#EDE9DF;color:#0E0F11;display:flex;flex-direction:column;overflow:hidden}
+.pm-hd{display:flex;align-items:center;justify-content:space-between;padding:8px;height:60px;box-sizing:border-box;border-bottom:1px solid #C9CBC9;flex:none}
+.pm-br{font-size:13px;padding:8px 10px;background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;color:#8C9292}
+.pm-br[aria-pressed="true"]{color:#0E0F11;border-bottom-color:#0E0F11}
+.pm-bd{padding:12px 16px 0;flex:1;display:flex;flex-direction:column;overflow-y:auto}
+.pm-row{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;background:none;border:0;border-top:1px solid #C9CBC9;padding:6px 0;cursor:pointer;text-align:left;color:inherit}
+.pm-row:hover .cond{color:#FC4F00}
+.pm-chip{font-size:13px;padding:8px 12px;border:1px solid #C9CBC9;border-radius:999px}
+.pm-chip:hover{border-color:#0E0F11}
+
+/* =====================================================================
+   RESPONSIVE: one page for every screen
+   gutters + visible slider cards are variables; each breakpoint changes them
+   ===================================================================== */
+:root{--gut:64px;--bn:4.3;--sbn:4.3}
+.rx-burger{display:none !important;cursor:pointer;color:inherit;margin-left:-10px}
+.pm{display:flex}
+/* big desktop 1680+ : more breathing room at the edges */
+@media (min-width:1680px){:root{--gut:96px}}
+/* small laptop 1024-1279 */
+@media (max-width:1279px){
+  :root{--gut:40px;--bn:3.3;--sbn:3.3}
+  header nav[aria-label="Main"]{gap:20px !important}
+  .mm-sb{grid-template-columns:200px 1fr 240px !important;gap:32px !important}
+  .rx-xps>div{padding:0 22px !important}
+  .rx-xps a.jb{margin-left:22px !important}
+  .rx-news{grid-template-columns:1fr 380px !important;gap:40px !important}
+  .rx-nb{font-size:92px !important}
+  .rx-fp .fp-l{padding:14px 16px !important}
+  .rx-fp>div:nth-child(4){padding:12px 16px !important}
+}
+/* tablet 768-1023 : menu moves into the drawer, sections stack */
+@media (max-width:1023px){
+  :root{--gut:32px;--bn:2.3;--sbn:2.3}
+  .rx-burger{display:flex !important}
+  .rx-div,header nav[aria-label="Brand"],header nav[aria-label="Main"],.mm-pan{display:none !important}
+  header{grid-template-columns:1fr auto !important}
+  header a[aria-label="Account"]{display:none !important}
+  .rx-fp{grid-template-columns:1fr 1fr !important;padding:20px var(--gut) 22px !important;gap:8px}
+  .rx-fp>div:first-child{grid-column:1 / -1;border-right:0 !important;padding:0 0 6px !important}
+  .rx-fp .fp-l{border:1px solid #2f3236 !important}
+  .rx-fp>div:nth-child(4){grid-column:1 / -1;padding:6px 0 !important}
+  .rx-fp>a{grid-column:1 / -1;justify-content:center;height:52px;padding:0 24px !important}
+  .hs-c{right:var(--gut);max-width:none !important;bottom:104px !important}
+  .rx-hctl{left:var(--gut);right:var(--gut) !important;bottom:24px !important;justify-content:space-between}
+  section[aria-label="Featured"] .ja{display:none !important}
+  .rx-xpset{gap:28px !important}
+  .rx-xps{grid-template-columns:1fr 1fr !important;justify-content:stretch !important;border-top:1px solid #C9CBC9}
+  .rx-xps>div{padding:14px 16px !important;border-right:0 !important;border-bottom:1px solid #C9CBC9}
+  .rx-xps>div:nth-child(odd){border-right:1px solid #C9CBC9 !important}
+  .rx-xps a.jb{grid-column:1 / -1;margin:16px 0 0 !important;width:100%}
+  .rx-wbt{font-size:48px !important}
+  .rx-vid{height:420px !important}
+  .rx-press{grid-template-columns:repeat(4,1fr) !important}
+  .rx-press li{border-bottom:1px solid #E2DED4}
+  
+  .duo .dl{left:24px;right:24px;bottom:24px}
+  .rx-vs{grid-template-columns:1fr 1fr !important;padding:8px 0 !important}
+  .rx-vs .vs-i{padding:16px 12px !important}
+  .rx-vs .vs-i:nth-child(3){border-left:0 !important}
+  .rx-vs .vs-i:nth-child(n+3){border-top:1px solid #E4E4E4}
+  .rx-wildhd{flex-wrap:wrap;gap:16px}
+  .wild{grid-template-columns:none !important;grid-auto-flow:column;grid-auto-columns:36%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .wild>*{scroll-snap-align:start}
+  .rx-news{grid-template-columns:1fr !important;gap:28px !important;padding-top:56px !important;padding-bottom:48px !important}
+  .rx-nb{font-size:80px !important}
+  .rx-fcols{grid-template-columns:1fr 1fr !important;gap:32px !important}
+  .rx-fcols>div:first-child{grid-column:1 / -1}
+  .rx-fbot{flex-wrap:wrap;gap:10px}
+  .qa-toast{left:var(--gut);right:var(--gut) !important}
+}
+/* phone up to 767 */
+@media (max-width:767px){
+  :root{--gut:16px;--bn:1.6;--sbn:1.3}
+  header .ico{width:44px !important;height:44px !important}
+  .ann-w{padding:0 8px !important}
+  .hs-c h1,.hs-c h2{font-size:56px !important}
+  .hs-c p{font-size:15px !important}
+  .hs-c .jb{padding:0 18px;font-size:14px;height:46px}
+  .hs-c>div:first-child{flex-wrap:wrap}
+  .rx-fp .fp-c{flex:1}
+  section[aria-labelledby="sb"] h2 .sb-t{font-size:20px !important}
+  section[aria-labelledby="sb"] h2>span.cond{font-size:15px !important}
+  #best,#xp,#faq{font-size:34px !important}
+  .sb-lab span[style*="font-size:30px"]{font-size:24px !important}
+  .rx-xpstage{height:220px !important}
+  .xp-ar{width:44px !important;height:44px !important}
+  .rx-xpset{gap:12px !important}
+  .rx-wb{padding-top:44px !important;padding-bottom:40px !important}
+  .rx-wbt{font-size:36px !important}
+  .rx-vid{height:300px !important}
+  .rx-press li{height:64px !important}
+  .duo{grid-template-columns:1fr !important}
+  
+  .duo .dl{left:16px;right:16px;bottom:18px}
+  .duo .dh{font-size:30px !important}
+  .rx-vs .vs-i{flex-direction:column;align-items:flex-start;gap:8px}
+  .wild{grid-auto-columns:62%}
+  .rx-wildhd h2 span.anton{font-size:28px !important}
+  .rx-nb{font-size:60px !important}
+  .rx-news .jb{padding:0 18px}
+  .rx-fcols{grid-template-columns:1fr 1fr !important;gap:28px 16px !important}
+  .fq-b{font-size:16px !important}
+  .sty-p{left:12px;bottom:12px}
+}
+/* polish after the full-size check */
+.rx-burger{background:none !important;border:0 !important;padding:0}
+@media (max-width:767px){
+  section[aria-labelledby="sb"]>div:first-child{flex-wrap:wrap;row-gap:10px}
+  section[aria-labelledby="sb"] h2{flex-wrap:wrap}
+  .rx-press{grid-template-columns:repeat(2,1fr) !important}
+  .rx-press li{border-bottom:1px solid #E2DED4}
+  .rx-press img{max-width:85%;height:auto}
+  .duo .dl{flex-direction:column;align-items:flex-start;gap:12px}
+}
+/* touch screens: no hover, so the quick add button is always shown */
+@media (hover:none){.qk .qk-bar{opacity:1;transform:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* quick add / configure buttons: same folded bottom-right corner as the cards */
+.qk-bar,.qk-mb{clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+
+/* ---- brand switch (multi-brand pattern: thin brand tabs at the very top, like Gap / Old Navy) ---- */
+.br-s{display:flex;height:36px;background:#EDE9DF;color:#0E0F11;border-bottom:1px solid #C9CBC9}
+.br-s button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;cursor:pointer;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#53585B;position:relative}
+.br-s button+button{border-left:1px solid #C9CBC9}
+.br-s button[aria-pressed="true"]{background:#FFFFFF;color:#0E0F11}
+.br-s button[aria-pressed="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#FC4F00}
+.br-s button:focus-visible{outline:2px solid #FC4F00;outline-offset:-2px}
+.br-s small{font:500 10px 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.04em;color:#8C9292;text-transform:none}
+.br-sm{font-family:'Anton',Impact,sans-serif;font-size:20px;letter-spacing:.02em;text-transform:uppercase;line-height:1}
+.br-s.rx-only{display:none}
+@media (max-width:1023px){.br-s.rx-only{display:flex}section[aria-label="Featured"]{height:max(440px, calc(100svh - 124px)) !important}}
+
+/* best sellers: intro column on the left so it doesn't read like the Shop by slider above */
+.bs-i{display:flex;flex-direction:column;gap:12px}.bs-p{margin:0;font-size:15px;line-height:1.55;color:#53585B;max-width:300px}
+@media (min-width:1024px){section[aria-labelledby="best"]{display:grid;grid-template-columns:280px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:56px;align-items:start;--bn:3.3}
+section[aria-labelledby="best"]>.bs-hd{grid-column:1;grid-row:1 / span 3;flex-direction:column;align-items:flex-start !important;gap:28px;margin:0 !important;padding-top:4px}
+section[aria-labelledby="best"]>:nth-child(n+2){grid-column:2}}
+@media (max-width:1023px){section[aria-labelledby="best"]>.bs-hd{flex-direction:column;align-items:flex-start !important;gap:16px}}
+.bs-hd>a{white-space:nowrap}
+@media (min-width:1024px) and (max-width:1279px){section[aria-labelledby="best"]{--bn:2.3;grid-template-columns:240px minmax(0,1fr);column-gap:40px}}
+/* header: transparent over the hero on desktop, turns solid (cream) on hover or while the mega menu is open */
+header{transition:background-color .3s,color .3s}
+@media (min-width:1024px){
+[data-hdr="trans"][data-nav][data-bg] header{background:linear-gradient(rgba(14,15,17,.45),rgba(14,15,17,0)) !important;border-top-color:transparent !important;border-bottom-color:transparent !important;color:#EDE9DF !important}
+[data-hdr="trans"][data-nav][data-bg] header > span:first-child img{filter:none !important}
+[data-hdr="trans"][data-nav][data-bg] header nav a,[data-hdr="trans"][data-nav][data-bg] header .mm-tab,[data-hdr="trans"][data-nav][data-bg] header .mm-brand[aria-pressed="true"]{color:#EDE9DF !important}
+[data-hdr="trans"][data-nav][data-bg] header .mm-brand[aria-pressed="false"]{color:rgba(237,233,223,.6) !important}
+[data-hdr="trans"][data-nav][data-bg] header .mm-tab:hover,[data-hdr="trans"][data-nav][data-bg] header .mm-brand:hover{color:#FC4F00 !important}
+[data-hdr="trans"][data-nav][data-bg] header span[style*="background:#53585B"]{background:rgba(237,233,223,.35) !important}
+[data-hdr][data-nav][data-bg] section[aria-label="Featured"]{margin-top:-57px !important;padding-top:57px;box-sizing:content-box}
+[data-hdr][data-nav][data-bg] header{border-bottom-width:0 !important}
+}
+.sty-p{display:flex;flex-direction:column}.sty-top{display:flex;align-items:stretch}.sty-top .sty-hd{flex:1}
+.sty-mv{width:40px;min-height:40px;flex:none;display:flex;align-items:center;justify-content:center;border:0;border-left:1px solid #2f3236;background:none;color:inherit;cursor:pointer}.sty-mv:hover{color:#FC4F00}.sty-mv:focus-visible{outline:2px solid #FC4F00;outline-offset:-2px}
+/* =====================================================================
+   PRODUCT CARD SYSTEM (949): four cards, one set of parts
+   shared: folded bottom-right corner, Montserrat 600 names, JetBrains Mono labels,
+   Anton numbers, the same swatch dot, orange only on hover / selected
+   A grid card (SuperMiata best sellers, unchanged)  B showcase (Apex-style)
+   C horizontal (results, compare)                   D feature (configure one wheel)
+   ===================================================================== */
+.pc-fold{position:relative;clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),calc(100% - 24px) 100%,0 100%)}
+.pc-fold::after{content:"";position:absolute;right:-5px;bottom:11.5px;width:34px;height:1px;background:var(--pc-edge,#E4E4E4);transform:rotate(-45deg);pointer-events:none;transition:background-color .25s}
+.pc-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8C9292}
+.pc-price{font-size:16px;font-weight:600}
+.pc-sw{width:16px;height:16px;border-radius:50%;border:0;padding:0;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);transition:transform .2s}.pc-sw:hover{transform:scale(1.15)}
+.pc-sw[aria-pressed="true"]{box-shadow:inset 0 0 0 1px rgba(0,0,0,.18),0 0 0 2px #fff,0 0 0 3px #0E0F11}
+.pc-cta{display:inline-flex;align-items:center;gap:8px;font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-weight:700;font-size:15px;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+/* B · showcase card (Apex-style): background-free product on a soft tile; hover lifts the tile to white like Apex,
+   darkens the edge, turns the name orange and grows the product a little */
+.pc2{display:flex;flex-direction:column;height:100%;box-sizing:border-box;background:#ECEAE4;color:#0E0F11;border:1px solid transparent;--pc-edge:transparent;text-decoration:none;transition:background-color .3s,border-color .3s}
+.pc2-im{display:block;position:relative;aspect-ratio:1;overflow:hidden;background:transparent}
+.pc2-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:9%;box-sizing:border-box;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.pc2-b{flex:1;display:flex;flex-direction:column;gap:10px;padding:6px 22px 26px}
+.pc2-n{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:32px;line-height:1;transition:color .25s}
+.pc2-p{margin:0;font-size:14px;line-height:1.55;color:#53585B;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc2-f{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.pc2:hover,.pc2:focus-visible{background:#FFFFFF;border-color:#E6E4DF;--pc-edge:#E6E4DF}
+.pc2:hover .pc2-n,.pc2:focus-visible .pc2-n{color:#FC4F00}
+.pc2:hover .pc2-im img{transform:scale(1.06)}
+.pc2:focus-visible{outline:2px solid #FC4F00;outline-offset:2px}
+
+/* C · horizontal card: photo left, specs right; compare toggle always visible (Baymard) */
+.pc3{display:grid;grid-template-columns:172px minmax(0,1fr);background:#fff;border:1px solid #E4E4E4;--pc-edge:#E4E4E4;transition:border-color .25s}
+.pc3:hover{border-color:#C9CBC9}.pc3[data-fit="true"]{border-color:#0E0F11;--pc-edge:#0E0F11}
+.pc3-im{position:relative;display:block;overflow:hidden;background:#F7F7F7;min-height:100%}
+.pc3-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.pc3:hover .pc3-im img{transform:scale(1.05)}
+.pc3-b{display:flex;flex-direction:column;gap:10px;padding:16px 18px 18px}
+.pc3-n{font-size:17px;font-weight:600;line-height:1.3}.pc3-n:hover{color:#FC4F00}
+.pc3-s{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #E4E4E4;border-bottom:1px solid #E4E4E4}
+.pc3-s>span{display:flex;flex-direction:column;gap:3px;padding:8px 8px 8px 0;min-width:0}
+.pc3-s>span+span{padding-left:8px;border-left:1px solid #E4E4E4}
+.pc3-v{font-family:'Anton',Impact,sans-serif;font-size:18px;line-height:1;text-transform:uppercase;white-space:nowrap}
+.pc3-note{font-size:13px;line-height:1.45;color:#53585B}
+.pc3-f{margin-top:auto;display:flex;align-items:center;gap:14px}
+.pc3-fit{display:inline-flex;align-items:center;gap:6px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:#0E0F11;color:#EDE9DF;padding:3px 8px}
+.cmp-t{display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:6px 0;cursor:pointer;font:500 13px Montserrat,system-ui,sans-serif;color:#0E0F11}
+.cmp-t i{width:16px;height:16px;border:1.5px solid #0E0F11;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;line-height:1}
+.cmp-t[aria-pressed="true"] i{background:#0E0F11;color:#fff}.cmp-t:hover{color:#FC4F00}.cmp-t:hover i{border-color:#FC4F00}
+.cmp-t[data-full="true"]{opacity:.35;cursor:not-allowed}
+
+/* D · feature card: one wheel, choose size + finish, numbers update (car-maker "design yours") */
+.pc4{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:#1A1C1F;color:#EDE9DF;--pc-edge:#2F3236}
+.pc4-im{position:relative;overflow:hidden;min-height:560px;background:#232528}
+.pc4-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.pc4-b{display:flex;flex-direction:column;gap:20px;padding:44px 48px 48px}
+.pc4-chips{display:flex;flex-wrap:wrap;gap:6px}
+.pc4-c{min-width:64px;height:40px;padding:0 12px;background:transparent;color:#EDE9DF;border:1px solid #53585B;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:16px;letter-spacing:.02em;transition:background-color .2s,color .2s,border-color .2s}
+.pc4-c:hover{border-color:#EDE9DF}.pc4-c[aria-pressed="true"]{background:#EDE9DF;color:#0E0F11;border-color:#EDE9DF}
+.pc4-st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #2F3236;border-bottom:1px solid #2F3236}
+.pc4-st>div{padding:14px 14px 14px 0}.pc4-st>div+div{padding-left:14px;border-left:1px solid #2F3236}
+.pc4-v{font-family:'Anton',Impact,sans-serif;font-size:30px;line-height:1;text-transform:uppercase}
+.pc4 .pc-sw[aria-pressed="true"]{box-shadow:inset 0 0 0 1px rgba(255,255,255,.2),0 0 0 2px #1A1C1F,0 0 0 3px #EDE9DF}
+.pc4 .pc-sw{width:22px;height:22px;box-shadow:inset 0 0 0 1px rgba(237,233,223,.45)}
+.pc-price{white-space:nowrap}
+
+/* line-up slider (B cards) */
+.lu-li{flex:0 0 calc((100% - var(--gut)) / var(--lun) - 12px);display:flex}
+:root{--lun:4.3}
+/* find your wheels */
+.fy-c{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px;background:#fff;color:#0E0F11;border:1px solid #C9CBC9;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.02em;transition:background-color .2s,color .2s,border-color .2s}
+.fy-c small{font:500 11px 'JetBrains Mono',monospace;color:#8C9292}
+.fy-c:hover{border-color:#0E0F11}.fy-c[aria-pressed="true"]{background:#0E0F11;color:#fff;border-color:#0E0F11}.fy-c[aria-pressed="true"] small{color:#C9CBC9}
+.fy-c[data-none="true"]{opacity:.4;cursor:not-allowed}
+.fy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmp{margin-top:28px;background:#fff;border:1px solid #0E0F11;animation:qkIn .35s cubic-bezier(.2,.8,.2,1)}
+.cmp-r{display:grid;border-bottom:1px solid #E4E4E4}.cmp-r:last-child{border-bottom:0}
+.cmp-r>span{padding:12px 16px;font-size:14px;line-height:1.45;min-width:0}
+.cmp-h>span{font-size:15px;font-weight:600;border-bottom:1px solid #0E0F11}.cmp-r .pc-k{align-self:center}
+.cmp-r>span[data-best="true"]{font-weight:700}.cmp-r>span[data-best="true"]::after{content:" · lightest";font:500 11px 'JetBrains Mono',monospace;color:#FC4F00}
+@media (max-width:1279px){:root{--lun:3.3}.pc4-b{padding:36px 32px 40px}.pc4-v{font-size:26px}}
+@media (max-width:1023px){
+  :root{--lun:2.3}
+  .fy-wrap{grid-template-columns:1fr !important;gap:28px !important}
+  .fy-side{position:static !important}
+  .pc4{grid-template-columns:1fr}.pc4-im{min-height:0;aspect-ratio:4/3}
+}
+@media (max-width:767px){
+  :root{--lun:1.3}
+  .fy-grid{grid-template-columns:1fr}
+  .pc3{grid-template-columns:112px minmax(0,1fr)}
+  .pc3-s{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pc3-s>span:nth-child(3){border-left:0;padding-left:0}
+  .pc3-s>span:nth-child(n+3){border-top:1px solid #E4E4E4}
+  .pc4-b{padding:28px 16px 32px}
+  .pc4-st{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pc4-st>div:nth-child(3){border-left:0;padding-left:0}
+  .pc4-st>div:nth-child(n+3){border-top:1px solid #2F3236}
+  .pc2-n{font-size:28px}
+  .cmp{overflow-x:auto}.cmp-g{min-width:560px}
+  .lu-hd,.fy-hd{flex-wrap:wrap;row-gap:12px}
+  .stg-h{font-size:96px !important}
+}
+@media (prefers-reduced-motion:reduce){.pc2-im img,.pc3-im img,.pc4-im img{transition:none}}
+/* since 2004 timeline: horizontal rail, swipe or arrows */
+.tl-stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;min-height:310px}
+.tl-txt,.tl-vis{display:grid}
+.tl-pane,.tl-art{grid-area:1/1;transition:opacity .5s,transform .7s cubic-bezier(.2,.75,.2,1)}
+.tl-pane{display:flex;flex-direction:column;gap:10px;align-self:center}
+.tl-big{font-size:clamp(96px,11vw,156px);line-height:.85;letter-spacing:-.01em;color:#EDE9DF}
+.tl-pane:last-child .tl-big{color:#FC4F00}
+.tl-h{font-size:22px;font-weight:600;line-height:1.3}
+.tl-p{margin:0;max-width:460px;font-size:16px;line-height:1.65;color:#C9CBC9}
+.tl-src{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8C9292}
+.tl-vis{position:relative;aspect-ratio:1;max-height:310px;justify-self:center;width:100%;max-width:310px;place-items:center}
+.tl-ring{grid-area:1/1;width:100%;height:100%;border-radius:50%;border:1px solid #2F3236;background:radial-gradient(closest-side,#1A1C1F,#0E0F11)}
+.tl-art{width:78%;height:78%;display:flex;align-items:center;justify-content:center;position:relative}
+.tl-art img{width:100%;height:100%;object-fit:contain}
+.tl-badge{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.tl-badge .anton{font-size:clamp(48px,6vw,80px);line-height:.9;text-transform:uppercase;color:#FC4F00}
+.tl-badge .mono{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#C9CBC9;max-width:220px}
+.tl-cap{position:absolute;bottom:-6%;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#8C9292}
+.tl-ct{font-size:13px;letter-spacing:.08em;color:#8C9292}
+.tl-rail{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;margin-top:28px}
+.tl-stop{display:flex;flex-direction:column;align-items:flex-start;gap:6px;background:none;border:0;padding:0 14px 4px 0;cursor:pointer;text-align:left;color:#8C9292;min-width:0}
+.tl-bar{position:relative;display:block;width:calc(100% + 14px);height:2px;background:#2F3236;margin:6px 0 12px}
+.tl-bar i{position:absolute;inset:0;background:#FC4F00;transform:scaleX(0);transform-origin:left}
+.tl-stop[data-past="true"] .tl-bar i{transform:scaleX(1)}
+.tl-stop[aria-selected="true"] .tl-bar i{animation:tlRun 6s linear forwards;animation-play-state:paused}
+#story[data-run="true"] .tl-stop[aria-selected="true"] .tl-bar i{animation-play-state:running}
+@keyframes tlRun{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes tlRunB{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+#story[data-cyc="1"] .tl-stop[aria-selected="true"] .tl-bar i{animation-name:tlRunB}
+.tl-lab{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;transition:color .3s}
+.tl-sub{font-size:12px;line-height:1.35;color:#53585B;transition:color .3s;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tl-stop[data-past="true"] .tl-lab{color:#C9CBC9}
+.tl-stop:hover .tl-lab,.tl-stop[aria-selected="true"] .tl-lab{color:#EDE9DF}
+.tl-stop:hover .tl-sub,.tl-stop[aria-selected="true"] .tl-sub{color:#C9CBC9}
+.tl-stop[aria-selected="true"] .tl-lab{color:#FC4F00}
+.tl-stop:focus-visible{outline:2px solid #FC4F00;outline-offset:4px}
+@media (max-width:1023px){.tl-stage{grid-template-columns:1fr;gap:28px;min-height:0}.tl-vis{grid-row:1;max-width:300px}}
+@media (max-width:767px){.tl-hd{flex-wrap:wrap}.tl-big{font-size:88px}.tl-h{font-size:19px}.tl-vis{max-width:240px}.tl-rail{margin-top:28px}.tl-lab,.tl-sub{display:none}}
+@media (prefers-reduced-motion:reduce){.tl-pane,.tl-art{transition:opacity .3s}.tl-stop[aria-selected="true"] .tl-bar i{animation:none;transform:scaleX(1)}}
+/* phone hero: text sits over the bright white car, so fade from the bottom instead of the left */
+@media (max-width:767px){section[aria-label="Featured"] .hs>div[aria-hidden="true"]{background:linear-gradient(to top,rgba(14,15,17,.94) 32%,rgba(14,15,17,.35) 70%,rgba(14,15,17,.1)) !important}}
+/* 949 best sellers: same tile hover as the line-up (soft tile -> white), no zoom, very light grey border */
+[data-bg] section[aria-labelledby="best"] li .cb{background:#ECEAE4 !important;border-color:#E6E4DF !important;transition:background-color .3s}
+[data-bg] section[aria-labelledby="best"] li .cb:hover{background:#FFFFFF !important;border-color:#E6E4DF !important}
+[data-bg] section[aria-labelledby="best"] li .cb>span:first-child{background:transparent !important}
+[data-bg] section[aria-labelledby="best"] li .cb::after{background:#E6E4DF}
+[data-bg] section[aria-labelledby="best"] li .cb img,[data-bg] section[aria-labelledby="best"] li .cb:hover img{transform:none !important}
+
+/* find your wheels: three-up spinning carousel */
+.fy-stage{--fyoff:150%;overflow:hidden}
+.fy-stage .fy-w{max-width:34%;transition:transform 1s cubic-bezier(.2,.75,.2,1),opacity .8s}
+.fy-stage .xp-ar{z-index:5}
+@media (max-width:767px){.fy-stage{--fyoff:112%}.fy-stage .fy-w{max-width:46%}}
+@media (prefers-reduced-motion:reduce){.fy-stage .fy-w{transition:opacity .3s}}
+
+/* find your wheels: product titles that move with the wheels */
+.fy-names{position:relative;height:46px;margin-top:14px;overflow:hidden;--fyn:450px}
+.fy-n{position:absolute;left:50%;top:0;white-space:nowrap;background:none;border:0;padding:4px 2px 8px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:26px;letter-spacing:.02em;text-transform:uppercase;color:#0E0F11;transition:transform 1s cubic-bezier(.2,.75,.2,1),opacity .8s}
+.fy-n::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:#FC4F00;transform:scaleX(0);transform-origin:left;transition:transform .5s .35s cubic-bezier(.2,.75,.2,1)}
+.fy-n[aria-current="true"]{cursor:default}.fy-n[aria-current="true"]::after{transform:scaleX(1)}
+.fy-n[aria-current="false"]:hover{opacity:.8 !important}
+@media (max-width:767px){.fy-names{--fyn:47vw;height:40px}.fy-n{font-size:21px}}
+@media (prefers-reduced-motion:reduce){.fy-n{transition:opacity .3s}}
+
+/* mega menu backdrop: the page behind the open menu is dimmed and blurred; hovering or clicking it closes the menu */
+.mm-veil{position:absolute;left:0;right:0;top:100%;height:100vh;z-index:-1;background:rgba(14,15,17,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:mmVeil .25s ease-out}
+@keyframes mmVeil{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.mm-veil{animation:none}}
+
+/* timeline milestone dots on the journey line */
+.tl-dot{position:absolute;left:0;top:50%;width:14px;height:14px;margin-top:-7px;box-sizing:border-box;border-radius:50%;background:#0E0F11;border:2px solid #53585B;z-index:1;transition:background-color .3s,border-color .3s,transform .3s,box-shadow .3s}
+.tl-stop[data-past="true"] .tl-dot{background:#FC4F00;border-color:#FC4F00}
+.tl-stop[aria-selected="true"] .tl-dot{border-color:#FC4F00;transform:scale(1.2);box-shadow:0 0 0 5px rgba(252,79,0,.2)}
+.tl-stop:hover .tl-dot{border-color:#EDE9DF}
+@media (max-width:767px){.tl-stop{padding-right:0}.tl-bar{width:100%}.tl-dot{width:10px;height:10px;margin-top:-5px}}
+
+/* hero banners on phone: keep the wheel in frame */
+@media (max-width:767px){.hs-img.hs-p2{object-position:30% 78% !important}.hs-img.hs-p3{object-position:40% 50% !important}}
+
+/* 949 6UL story on phones: fills exactly one screen (Dec 2 comment). Capped at 812px so the canvas phone board shows a real phone screen. */
+@media (max-width:767px){
+#story{box-sizing:border-box;display:flex;flex-direction:column;height:100svh;min-height:640px;padding:32px var(--gut) 24px !important}
+#story .tl-hd{margin-bottom:16px !important;gap:12px !important}
+#story #her{font-size:44px !important}
+#story .tl-hd p{font-size:15px !important;line-height:1.5 !important}
+#story .tl-stage{flex:1;min-height:0;gap:14px;align-content:center}
+#story .tl-vis{max-width:210px;max-height:210px}
+#story .tl-big{font-size:60px}
+#story .tl-pane{gap:6px}
+#story .tl-h{font-size:17px}
+#story .tl-p{font-size:14px;line-height:1.5}
+#story .tl-rail{margin-top:auto;padding-top:12px}
+}
+
+/* blog / tech articles: 3 cards, image 4:3 with the folded corner; sideways rail on phones */
+.bl{padding:56px var(--gut);background:#F6F5F1;border-top:1px solid #E2DED4}
+.bl-hd{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:flex-end;margin-bottom:28px}
+.bl-hd h2{margin:14px 0 0;font-size:44px;line-height:1}
+.bl-hd p{margin:12px 0 0;font-size:15px;line-height:1.6;color:#53585B;max-width:520px}
+.bl-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.bl-c{display:flex;flex-direction:column;height:100%;text-decoration:none;color:#0E0F11;background:#FFFFFF;border:1px solid #E6E3DB;transition:border-color .25s}.bl-c:hover{border-color:#CFCBC1}
+.bl-im{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;background:#232528;--pc-edge:#F6F5F1}
+.bl-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.bl-b{display:flex;flex-direction:column;gap:10px;padding:18px 20px 22px;flex:1}
+.bl-m{display:flex;gap:10px;align-items:center}.bl-tag{color:#FC4F00}
+.bl-t{font-family:Montserrat,system-ui,sans-serif;font-weight:600;font-size:21px;line-height:1.3;letter-spacing:-.01em;transition:color .25s}
+.bl-p{margin:0;font-size:14px;line-height:1.55;color:#53585B}
+.bl-r{margin-top:auto;padding-top:6px;align-self:flex-start}
+.bl-c:hover .bl-im img{transform:scale(1.05)}.bl-c:hover .bl-t{color:#FC4F00}
+.bl-c:focus-visible{outline:2px solid #FC4F00;outline-offset:4px}
+@media (max-width:1023px){.bl-g{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px) / 2.2);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.bl-g>li{scroll-snap-align:start}}
+@media (max-width:767px){.bl-hd h2{font-size:34px}.bl-g{grid-auto-columns:80%;gap:16px;margin-right:calc(-1 * var(--gut))}.bl-g::-webkit-scrollbar{display:none}.bl-t{font-size:19px}}
+@media (prefers-reduced-motion:reduce){.bl-im img{transition:none}}
+
+/* reviews rail (Kansei "on YouTube" + quotes): one row, scrolls sideways, every card credits its source */
+.rv{margin-top:40px}
+.rv-hd{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.rv-vp{overflow:hidden}
+.rv-rail{--rvb:calc((100% - 48px) / 4.3);list-style:none;margin:0;padding:0;display:flex;gap:12px;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.rv-ft{display:flex;align-items:center;gap:24px;margin-top:22px}.rv-tr{flex:1;height:2px;background:#E2DED4;position:relative}.rv-tr span{position:absolute;left:0;top:0;height:2px;background:#0E0F11;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.rv-rail::-webkit-scrollbar{display:none}
+.rv-li{flex:0 0 var(--rvb);scroll-snap-align:start;display:flex}
+.rv-c{flex:1;display:flex;flex-direction:column;margin:0;text-decoration:none;color:#0E0F11;--pc-edge:#E2DED4}
+.rv-q{background:#FFFFFF;border:1px solid #E6E3DB;padding:18px 20px 20px;gap:10px}
+.rv-m{font-family:'Anton',Impact,sans-serif;font-size:36px;line-height:.7;color:#FC4F00;height:18px}
+.rv-t{margin:0;font-family:Montserrat,system-ui,sans-serif;font-weight:500;font-size:14px;line-height:1.6;color:#2F3236}
+.rv-f{margin-top:auto;display:flex;flex-direction:column;gap:4px;padding-top:12px;border-top:1px solid #E2DED4}
+.rv-who{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.rv-src{text-decoration:none}.rv-src:hover{color:#FC4F00}
+.rv-v{background:#fff;border:1px solid #E6E3DB;transition:border-color .25s}
+.rv-v:hover{border-color:#0E0F11}
+.rv-im{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#0E0F11}
+.rv-im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.34);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.rv-v[href*="_y7B9"] .rv-im img,.rv-v[href*="vhR2"] .rv-im img{transform:none}
+.rv-v:hover .rv-im img{transform:scale(1.38)}
+.rv-v[href*="_y7B9"]:hover .rv-im img,.rv-v[href*="vhR2"]:hover .rv-im img{transform:scale(1.04)}
+.rv-play{position:absolute;left:12px;bottom:12px;width:32px;height:32px;border-radius:50%;background:#FC4F00;color:#fff;display:flex;align-items:center;justify-content:center;padding-left:3px;box-sizing:border-box}
+.rv-b{display:flex;flex-direction:column;gap:6px;padding:12px 16px 16px;flex:1}
+.rv-ch{color:#FC4F00}
+.rv-vt{font-family:Montserrat,system-ui,sans-serif;font-weight:500;font-size:13px;line-height:1.45;flex:1}
+.rv-v:hover .rv-vt{color:#FC4F00}
+@media (max-width:1023px){.rv-rail{--rvb:calc((100% - 12px) / 2.3)}}
+@media (max-width:767px){.rv{margin-top:32px;margin-right:calc(-1 * var(--gut))}.rv-rail{--rvb:72%}.rv-ft{margin-right:var(--gut)}}
+@media (prefers-reduced-motion:reduce){.rv-im img{transition:none}}
+.rv-st{display:inline-flex;gap:2px;color:#FC4F00;height:16px;align-items:flex-start}.rv-q .rv-st svg{width:11px;height:11px}
+.rv-rt{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#0E0F11;padding:8px 14px;border:1px solid #C9CBC9;transition:border-color .2s}
+.rv-rt:hover{border-color:#0E0F11}.rv-rt .rv-st{height:auto;align-items:center}
+.rv-rn{font-family:'Anton',Impact,sans-serif;font-size:24px;line-height:1}
+.rv-hd-l{align-items:flex-end;margin-bottom:28px}.rv-hd-l h2{margin:14px 0 0;font-size:44px;line-height:1}
+.rv-sec .rv-q{background:#FFFFFF}
+@media (max-width:767px){.rv-sec .rv-vp{margin-right:calc(-1 * var(--gut))}.rv-hd-l h2{font-size:34px}}
+
+
+/* ===== shared elements layer: same tokens + hovers on 949, SuperMiata and the Elements board ===== */
+:root{--e-ink:#0E0F11;--e-orange:#FC4F00;--e-orange-hover:#E04600;--e-bone:#EDE9DF;--e-paper:#F6F5F1;--e-white:#FFFFFF;
+  --e-text2:#53585B;--e-meta:#8C9292;--e-line:#E2DED4;--e-line-hover:#C9CBC9;--e-dark-card:#1A1C1F;--e-card:#ECEAE4;--e-ink-hover:#2F3236;
+  --e-line-dark:rgba(237,233,223,.18);--e-line-dark-hover:#EDE9DF;--e-zoom:1.04;--e-ease:cubic-bezier(.2,.8,.2,1)}
+/* light cards: one rest border, one hover border */
+.bl-c,.rv-q,.rv-v,.rv-rt{border-color:var(--e-line) !important}
+.bl-c:hover,.rv-v:hover,.rv-rt:hover,.pm-chip:hover{border-color:var(--e-line-hover) !important}
+section[aria-labelledby="best"] li .cb,[data-bg] section[aria-labelledby="best"] li .cb{border-color:var(--e-line) !important}
+section[aria-labelledby="best"] li .cb:hover,[data-bg] section[aria-labelledby="best"] li .cb:hover{border-color:var(--e-line-hover) !important}
+section[aria-labelledby="best"] li .cb::after,[data-bg] section[aria-labelledby="best"] li .cb::after{background:var(--e-line) !important}
+section[aria-labelledby="best"] li .cb:hover::after,[data-bg] section[aria-labelledby="best"] li .cb:hover::after{background:var(--e-line-hover) !important}
+/* store card fill: grey at rest, white on hover (same on both brands) */
+section[aria-labelledby="best"] li .cb,[data-bg] section[aria-labelledby="best"] li .cb{background:#ECEAE4 !important;transition:background-color .3s,border-color .3s}
+section[aria-labelledby="best"] li .cb:hover,[data-bg] section[aria-labelledby="best"] li .cb:hover{background:var(--e-white) !important}
+section[aria-labelledby="best"] li .cb>span:first-child,[data-bg] section[aria-labelledby="best"] li .cb>span:first-child{background:transparent !important}
+section[aria-labelledby="best"] li .cb img,section[aria-labelledby="best"] li .cb:hover img{transform:none !important}
+/* line-up card behaves exactly like the store card: same fill, same two borders */
+.pc2{border-color:var(--e-line) !important;--pc-edge:var(--e-line)}
+.pc2:hover,.pc2:focus-visible{border-color:var(--e-line-hover) !important;--pc-edge:var(--e-line-hover)}
+/* dark cards */
+.fp-c:hover,.pc4-c:hover{border-color:var(--e-line-dark-hover)}
+/* one image zoom for every card */
+.tile:hover img,section[aria-labelledby="gen"] a.tile:hover img,.wild a:hover img,.gx:hover img,.sb-card:hover img,.v1-card:hover img,.mm-fc:hover .mm-fc-img img,.bl-c:hover .bl-im img,.pc2:hover .pc2-im img{transform:scale(var(--e-zoom))}
+/* buttons: explicit hover colours */
+.jb:hover{filter:none}
+.jb{transition:background-color .25s,color .25s,box-shadow .25s}
+.jb-o:hover{background:var(--e-orange-hover)}
+.jb-d:hover{background:var(--e-ink-hover)}
+.jb-l:hover{background:var(--e-bone)}
+.jb-g:hover{background:rgba(237,233,223,.1)}
+/* text links: one weight, one hover */
+.pc-cta,a.cond[style*="border-bottom"]{font-weight:700}
+.pc-cta{transition:color .25s}
+a.pc-cta:hover,a:hover>.pc-cta,a:hover .bl-r{color:var(--e-orange)}
+/* carousel arrows: same nudge everywhere */
+.xp-ar svg{transition:transform .4s var(--e-ease)}
+.xp-ar[aria-label^="Next"]:hover svg{transform:translateX(4px)}
+.xp-ar[aria-label^="Previous"]:hover svg{transform:translateX(-4px)}
+@media (max-width:767px){
+  /* every section H2 is 34px on phones */
+  #lu,#fy,#best,#xp,#faq,#own,#blg{font-size:34px !important}
+  /* Find your setup has 3 stats: the third spans the row so no empty cell */
+  #setup .rx-xps>div:nth-child(3){grid-column:1 / -1;border-right:0 !important}
+}
+</style>
+<style>
+.el{padding:72px 64px 96px;background:#F6F5F1;min-height:100vh;box-sizing:border-box}
+.el-sec{margin-top:64px;padding-top:28px;border-top:1px solid #0E0F11}
+.el-sec>h2{margin:0 0 6px;font-size:44px}
+.el-sec>p{margin:0 0 28px;max-width:760px;font-size:15px;line-height:1.6;color:#53585B}
+.el-lab{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:0 0 12px}
+.el-lab b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.02em}
+.el-lab code,.el-tbl code{font:500 11px 'JetBrains Mono',monospace;color:#53585B;background:#EAE7DF;padding:2px 6px}
+.el-lab span{font-size:13px;color:#8C9292}
+.el-g{display:grid;gap:24px;align-items:start}
+.el-tbl{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid #E2DED4}
+.el-tbl th{text-align:left;font:600 11px 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#8C9292;padding:12px 14px;border-bottom:1px solid #E2DED4}
+.el-tbl td{padding:14px;border-bottom:1px solid #EFECE5;vertical-align:middle}
+.el-sw{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.el-sw>div{background:#fff;border:1px solid #E2DED4}
+.el-sw i{display:block;height:84px;border-bottom:1px solid #E2DED4}
+.el-sw span{display:block;padding:10px 12px 12px;font-size:12px;line-height:1.5;color:#53585B}
+.el-sw b{display:block;font:600 12px 'JetBrains Mono',monospace;color:#0E0F11}
+.el-dark{background:#0E0F11;color:#EDE9DF;padding:28px}
+.el-row{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
+.el-note{font-size:12px;color:#8C9292;margin-top:10px;line-height:1.5}
+.el .bl-g{display:grid}
+.el ul{list-style:none;margin:0;padding:0}
+@media (max-width:1023px){.el{padding:40px 16px}.el-sw{grid-template-columns:repeat(2,1fr)}.el-g{grid-template-columns:1fr !important}}
+</style>
+</helmet>
+<div class="el">
+  <span class="eb">949 Racing + SuperMiata · design system</span>
+  <h1 class="anton" style="margin:12px 0 10px;font-size:72px;line-height:.95">Elements</h1>
+  <p style="margin:0;max-width:820px;font-size:16px;line-height:1.6;color:#53585B">Every element the two homepages use, in one place, built from the same CSS and markup as the pages. Hover anything: the hover here is the hover on the site. Both brands share these elements; only photos and copy change. The full Horizon handoff (settings ids, sizes, palette) is in <code style="font:500 12px JetBrains Mono,monospace">ELEMENTS-HORIZON.md</code> next to the generators.</p>
+
+  <section class="el-sec"><h2 class="anton">Type scale</h2><p>Six heading levels plus body styles. Desktop / phone sizes are what the pages use today. Horizon only offers fixed sizes (10–184px) and shrinks big sizes on its own, so a few levels need a small CSS override; the last column says which.</p>
+    <table class="el-tbl"><tr><th>Level</th><th>Specimen</th><th>Desktop / phone</th><th>Font</th><th>Used for</th><th>Horizon</th></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H1</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Hero headline</div></td><td><span style="font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;font-size:64px">Light. Stiff. Raced.</span></td><td style="white-space:nowrap"><b>104px</b> / 56px</td><td style="font-size:12px;color:#53585B">Anton 400 · uppercase · lh .92</td><td style="font-size:12px;color:#53585B">Hero slides, one per page</td><td><code>type_size_h1 = 88 + CSS override 104 / 56</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H2</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Section heading</div></td><td><span style="font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;font-size:44px">Best sellers</span></td><td style="white-space:nowrap"><b>44px</b> / 34px</td><td style="font-size:12px;color:#53585B">Anton 400 · uppercase · lh 1</td><td style="font-size:12px;color:#53585B">Every section title</td><td><code>type_size_h2 = 48 (closest) + CSS 44 / 34</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H3</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Card title · big numbers</div></td><td><span style="font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;font-size:32px">6UL 15"</span></td><td style="white-space:nowrap"><b>32px</b> / 28px</td><td style="font-size:12px;color:#53585B">Anton 400 · uppercase · lh 1</td><td style="font-size:12px;color:#53585B">Line-up cards, stats row, Find your wheels/setup</td><td><code>type_size_h3 = 32</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H4</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Sub heading · tabs · card label</div></td><td><span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:30px">Shop by Year</span></td><td style="white-space:nowrap"><b>30px</b> / 24px</td><td style="font-size:12px;color:#53585B">Barlow Condensed 700 · uppercase · .02em</td><td style="font-size:12px;color:#53585B">Shop by tabs + card titles, carousel names (26)</td><td><code>type_size_h4 = 32 (font: accent) + CSS 30 / 24</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H5</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Eyebrow</div></td><td><span style="font-family:'Barlow Condensed',sans-serif;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#FC4F00;font-size:16px">Featured collection</span></td><td style="white-space:nowrap"><b>16px</b> / 16px</td><td style="font-size:12px;color:#53585B">Barlow Condensed 600 · uppercase · .08em · orange</td><td style="font-size:12px;color:#53585B">Above every H2 (with 56px orange line)</td><td><code>type_size_h5 = 16 (accent, loose, uppercase)</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">H6</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Meta label</div></td><td><span style="font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#8C9292;font-size:11px">182 products</span></td><td style="white-space:nowrap"><b>11px</b> / 10px</td><td style="font-size:12px;color:#53585B">JetBrains Mono 400 · uppercase · .06em · #8C9292</td><td style="font-size:12px;color:#53585B">Counts, sources, small labels</td><td><code>type_size_h6 = 12 (subheading font) + CSS 11</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">P lead</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Lead paragraph</div></td><td><span style="font-family:Montserrat,sans-serif;font-size:16px">Coilovers, big brakes, cooling and engine parts.</span></td><td style="white-space:nowrap"><b>16px</b> / 15px</td><td style="font-size:12px;color:#53585B">Montserrat 400 · lh 1.6</td><td style="font-size:12px;color:#53585B">Hero + banner text</td><td><code>type_size_paragraph = 16</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">P</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Body</div></td><td><span style="font-family:Montserrat,sans-serif;font-size:15px">What Miata owners buy first.</span></td><td style="white-space:nowrap"><b>15px</b> / 15px</td><td style="font-size:12px;color:#53585B">Montserrat 400 · lh 1.6 · #53585B</td><td style="font-size:12px;color:#53585B">Section intros, FAQ answers</td><td><code>paragraph 16 → CSS 15</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">Small</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Card text</div></td><td><span style="font-family:Montserrat,sans-serif;font-size:14px">Ride is very compliant without compromising handling.</span></td><td style="white-space:nowrap"><b>14px</b> / 14px</td><td style="font-size:12px;color:#53585B">Montserrat 400–500 · lh 1.5</td><td style="font-size:12px;color:#53585B">Card descriptions, reviews</td><td><code>.text-sm (14)</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">Title</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Card title (text)</div></td><td><span style="font-family:Montserrat,sans-serif;font-size:16px">Tecna or Xida?</span></td><td style="white-space:nowrap"><b>16–21px</b> / 16–19px</td><td style="font-size:12px;color:#53585B">Montserrat 600</td><td style="font-size:12px;color:#53585B">Product name 16, article title 21/19, FAQ 18/16</td><td><code>block setting</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">Link</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Text link</div></td><td><span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;font-size:15px">All wheels →</span></td><td style="white-space:nowrap"><b>15–16px</b> / 15px</td><td style="font-size:12px;color:#53585B">Barlow Condensed 700 · uppercase · .08em · 1px underline</td><td style="font-size:12px;color:#53585B">"View all" links, card CTAs</td><td><code>button style: link</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">Button</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Button label</div></td><td><span style="font-family:Montserrat,sans-serif;font-size:16px">Shop wheels</span></td><td style="white-space:nowrap"><b>16px</b> / 14px</td><td style="font-size:12px;color:#53585B">Montserrat 500</td><td style="font-size:12px;color:#53585B">All .jb buttons</td><td><code>type_font_button_primary = body</code></td></tr><tr><td><b style="font:600 13px JetBrains Mono,monospace">Display</b><div style="font-size:12px;color:#8C9292;margin-top:2px">Feature words (not a heading)</div></td><td><span style="font-family:Anton,Impact,sans-serif;text-transform:uppercase;line-height:1;font-size:64px">No bling.</span></td><td style="white-space:nowrap"><b>120–156px</b> / 60–88px</td><td style="font-size:12px;color:#53585B">Anton 400 · uppercase</td><td style="font-size:12px;color:#53585B">Newsletter, 949 timeline, banner words</td><td><code>custom section setting</code></td></tr></table>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Colours</h2><p>Fifteen colours across both pages. Horizon 4.5 uses one colour palette (background, foreground and numbered colours) instead of colour schemes; every button, input and badge picks a colour from it. The slot each colour goes into is under its name.</p>
+    <div class="el-sw"><div><i style="background:#0E0F11"></i><span><b>#0E0F11</b>Asphalt<br>Text, dark sections, dark button<br><code style="font:500 10px JetBrains Mono,monospace">foreground</code></span></div><div><i style="background:#EDE9DF"></i><span><b>#EDE9DF</b>Bone<br>Text on dark, light canvas<br><code style="font:500 10px JetBrains Mono,monospace">background</code></span></div><div><i style="background:#FC4F00"></i><span><b>#FC4F00</b>Race orange<br>Primary button, eyebrow, hover text, active tab line<br><code style="font:500 10px JetBrains Mono,monospace">color1</code></span></div><div><i style="background:#53585B"></i><span><b>#53585B</b>Graphite<br>Body copy, secondary text<br><code style="font:500 10px JetBrains Mono,monospace">color2</code></span></div><div><i style="background:#C9CBC9"></i><span><b>#C9CBC9</b>Line strong<br>Dividers, rails, card hover border<br><code style="font:500 10px JetBrains Mono,monospace">color3</code></span></div><div><i style="background:#E2DED4"></i><span><b>#E2DED4</b>Line<br>Card border at rest, section borders<br><code style="font:500 10px JetBrains Mono,monospace">color4</code></span></div><div><i style="background:#F6F5F1"></i><span><b>#F6F5F1</b>Paper<br>Soft section background<br><code style="font:500 10px JetBrains Mono,monospace">color5</code></span></div><div><i style="background:#FFFFFF"></i><span><b>#FFFFFF</b>White<br>Cards, white sections, card hover fill<br><code style="font:500 10px JetBrains Mono,monospace">color6</code></span></div><div><i style="background:#ECEAE4"></i><span><b>#ECEAE4</b>Card<br>Product card fill at rest<br><code style="font:500 10px JetBrains Mono,monospace">color10</code></span></div><div><i style="background:#8C9292"></i><span><b>#8C9292</b>Steel<br>Meta labels, struck price<br><code style="font:500 10px JetBrains Mono,monospace">color7</code></span></div><div><i style="background:#1A1C1F"></i><span><b>#1A1C1F</b>Carbon<br>Dark card (Shop by)<br><code style="font:500 10px JetBrains Mono,monospace">color8</code></span></div><div><i style="background:#E04600"></i><span><b>#E04600</b>Orange hover<br>Primary button hover<br><code style="font:500 10px JetBrains Mono,monospace">override (see doc)</code></span></div><div><i style="background:#2F3236"></i><span><b>#2F3236</b>Asphalt hover<br>Dark button hover, review text<br><code style="font:500 10px JetBrains Mono,monospace">color9</code></span></div><div><i style="background:#C2410C"></i><span><b>#C2410C</b>Sale red<br>Sale price<br><code style="font:500 10px JetBrains Mono,monospace">color11</code></span></div><div><i style="background:#2B2D30"></i><span><b>#2B2D30</b>Badge dark<br>"Best seller" badge<br><code style="font:500 10px JetBrains Mono,monospace">color12</code></span></div></div>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Hover rules</h2><p>One rule per element type, the same on both pages. Borders only ever change between the two line colours (light) or to bone (dark).</p>
+    <table class="el-tbl"><tr><th>Element</th><th>On hover</th><th>Where</th></tr><tr><td><b>Store card</b></td><td>fill #ECEAE4 → white, border #E2DED4 → #C9CBC9, name → orange, quick add bar slides in. Image does not zoom.</td><td style="font-size:12px;color:#53585B">.cb.qk (best sellers, collections)</td></tr><tr><td><b>Light card</b></td><td>border #E2DED4 → #C9CBC9, title or link → orange, image zoom 1.04</td><td style="font-size:12px;color:#53585B">Line-up card, article, video review, rating chip</td></tr><tr><td><b>Dark card</b></td><td>border rgba(bone,.18) → #EDE9DF, image zoom 1.04</td><td style="font-size:12px;color:#53585B">Shop by cards, Find my part</td></tr><tr><td><b>Primary button</b></td><td>orange #FC4F00 → #E04600, arrow moves 3px</td><td style="font-size:12px;color:#53585B">.jb-o</td></tr><tr><td><b>Dark button</b></td><td>#0E0F11 → #2F3236, arrow moves 3px</td><td style="font-size:12px;color:#53585B">.jb-d</td></tr><tr><td><b>Ghost button (on dark)</b></td><td>transparent → bone 10%, arrow moves 3px</td><td style="font-size:12px;color:#53585B">.jb-g</td></tr><tr><td><b>Text link</b></td><td>text + underline → orange</td><td style="font-size:12px;color:#53585B">a.cond underline, .pc-cta</td></tr><tr><td><b>Arrows</b></td><td>icon nudges 4px in its direction</td><td style="font-size:12px;color:#53585B">.ja (rails), .xp-ar (carousels)</td></tr><tr><td><b>Tabs</b></td><td>inactive grey → #53585B; active has 3px orange line</td><td style="font-size:12px;color:#53585B">.sb-t, .xp-t</td></tr><tr><td><b>Quick add bar</b></td><td>appears on card hover; bar → orange</td><td style="font-size:12px;color:#53585B">.qk-bar</td></tr><tr><td><b>Nav / footer / FAQ links</b></td><td>text → orange</td><td style="font-size:12px;color:#53585B">header, footer, .fq-b</td></tr></table>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Buttons and links</h2><p>Three button colours, two shapes (cut corner for page CTAs, straight edge inside heroes), one text link style. Arrows and tabs below.</p>
+    <div class="el-lab"><b>Buttons</b><code>.jb .jb-o / .jb-d / .jb-g (+ .jb-n straight edge)</code><span>Primary orange, dark, ghost on dark · text link a.cond + .pc-cta</span></div>
+    <div class="el-row" style="padding:28px;background:#fff;border:1px solid #E2DED4">
+      <a href="#" class="jb jb-o">Shop wheels <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="jb jb-o jb-n">Shop wheels <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="jb jb-d">Shop 15×7 6UL · $199 <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="cond" style="font-size:16px;border-bottom:1px solid #0E0F11">All wheels →</a>
+      <a href="#" class="pc-cta">Read article →</a>
+    </div>
+    <div class="el-row el-dark" style="margin-top:12px">
+      <a href="#" class="jb jb-o">Shop by year <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="jb jb-g">Find your wheels <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="jb jb-g jb-n">See fitments <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11"><path d="M0 0l9 5.5L0 11z" fill="currentColor"></path></svg></a>
+      <a href="#" class="cond" style="font-size:15px;border-bottom:1px solid #EDE9DF">View cart</a>
+      <button type="button" class="vid-b" aria-label="Pause video" style="width:44px;height:44px;border-radius:50%;border:1px solid rgba(237,233,223,.6);background:rgba(14,15,17,.3);color:#EDE9DF;display:flex;align-items:center;justify-content:center;cursor:pointer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 14 14"><rect x="3" y="2" width="3" height="10" fill="currentColor"></rect><rect x="8" y="2" width="3" height="10" fill="currentColor"></rect></svg></button>
+    </div>
+    <div class="el-g" style="grid-template-columns:1fr 1fr;margin-top:24px">
+      <div><div class="el-lab"><b>Rail arrows + progress</b><code>.ja</code><span>Under every slider</span></div><div class="el-row" style="padding:20px 28px;background:#fff;border:1px solid #E2DED4"><div aria-hidden="true" style="flex:1;height:2px;background:#C9CBC9;position:relative"><span style="position:absolute;top:0;height:2px;background:#0E0F11;left:0;width:40%"></span></div><span style="display:flex;gap:6px"><button type="button" class="ja" aria-label="Previous"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 7 4 18l11 11M4 18h28"></path></svg></button><button type="button" class="ja" aria-label="Next"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 7l11 11-11 11M32 18H4"></path></svg></button></span></div></div>
+      <div><div class="el-lab"><b>Section tabs</b><code>.sb-t</code><span>Shop by Year / Category (Find your wheels uses .xp-t, same rules)</span></div><div class="el-row" style="padding:20px 28px;background:#fff;border:1px solid #E2DED4;column-gap:18px"><button type="button" role="tab" class="sb-t" aria-selected="true" style="font-size:34px;color:#0E0F11">Shop by Year</button><button type="button" role="tab" class="sb-t" aria-selected="false" style="font-size:34px;color:#C9CBC9">Shop by Category</button></div></div>
+    </div>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Product cards</h2><p>Two product cards. A is the store card for best sellers and every collection grid on both brands (quick add on hover, swatches, badge, sale price). B is the 949 line-up card with a short description and a text CTA.</p>
+    <div class="el-lab"><b>A · Store card</b><code>.cb.qk</code><span>Best sellers + collections, both brands</span></div>
+    <section aria-labelledby="best" style="display:block;padding:0"><ul class="el-g" style="grid-template-columns:repeat(4,minmax(0,1fr))"><li style="display:flex"><div class="cb qk" style="flex:1;display:flex;flex-direction:column;background:#fff;border:1px solid #E4E4E4">
+              <span style="position:relative;display:block;aspect-ratio:1;background:#F7F7F7;overflow:hidden">
+                <a href="#" style="display:block;width:100%;height:100%"><img src="assets/168be665f65116e08a74bc633976bbd1.jpg" alt="15x8 6UL" style="width:100%;height:100%;display:block;object-fit:contain;padding:8%;box-sizing:border-box;transition:opacity .3s"></a>
+                <span style="background:#2B2D30;color:#fff;position:absolute;right:12px;top:12px;border-radius:999px;padding:5px 10px;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase">Best seller</span>
+                <!-- quick add bar: shows on card hover (Criquet); kits get Configure -> product page -->
+                <button type="button" class="qk-bar" style="">Quick add +</button>
+                <a href="#" class="qk-bar" style="display:none"></a>
+                <!-- quick add panel: one option at a time, replaces the bar; the last pick adds to cart -->
+                <span class="qk-pan" role="group" aria-label="Choose options" style="display:none">
+                  <span class="qk-hd"><button type="button" class="qk-ic" aria-label="Back" style="">←</button><span class="qk-h"></span><span class="qk-n"></span><button type="button" class="qk-ic" aria-label="Close">×</button></span>
+                  <span class="qk-g"></span>
+                </span>
+              </span>
+              <span style="flex:1;display:flex;flex-direction:column;gap:10px;padding:16px 16px 18px">
+                <span style="display:flex;gap:6px;align-items:center;min-height:20px">
+                  <span style="display:flex;gap:6px;align-items:center;"><button type="button" class="qk-sw" title="Charcoal" aria-label="Charcoal" style="background:#3A3D41;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)"></button><button type="button" class="qk-sw" title="Bronze" aria-label="Bronze" style="background:#A9692A;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)"></button><button type="button" class="qk-sw" title="Silver" aria-label="Silver" style="background:#C7C9CC;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)"></button><span style=";font-size:11px;color:#53585B">Charcoal</span></span>
+                  <span style="font-size:12px;font-weight:600;display:none"></span>
+                </span>
+                <a href="#" style="font-size:16px;font-weight:600;line-height:1.35;min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">15x8 6UL</a>
+                <span style="margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:16px;font-weight:600;">From $209</span><s style="font-size:14px;color:#8C9292;display:none"><span class="sr-only">Was </span></s></span></span>
+              </span>
+            </div></li><li style="display:flex"><div class="cb qk" style="flex:1;display:flex;flex-direction:column;background:#fff;border:1px solid #E4E4E4">
+              <span style="position:relative;display:block;aspect-ratio:1;background:#F7F7F7;overflow:hidden">
+                <a href="#" style="display:block;width:100%;height:100%"><img src="assets/4c8ebce211b82f6769f8c38f9697bff9.png" alt="Tecna coilovers 90–05 Miata" style="width:100%;height:100%;display:block;object-fit:contain;padding:8%;box-sizing:border-box;transition:opacity .3s"></a>
+                <span style="display:none;position:absolute;right:12px;top:12px;border-radius:999px;padding:5px 10px;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase"></span>
+                <!-- quick add bar: shows on card hover (Criquet); kits get Configure -> product page -->
+                <button type="button" class="qk-bar" style="">Quick add +</button>
+                <a href="#" class="qk-bar" style="display:none"></a>
+                <!-- quick add panel: one option at a time, replaces the bar; the last pick adds to cart -->
+                <span class="qk-pan" role="group" aria-label="Choose options" style="display:none">
+                  <span class="qk-hd"><button type="button" class="qk-ic" aria-label="Back" style="">←</button><span class="qk-h"></span><span class="qk-n"></span><button type="button" class="qk-ic" aria-label="Close">×</button></span>
+                  <span class="qk-g"></span>
+                </span>
+              </span>
+              <span style="flex:1;display:flex;flex-direction:column;gap:10px;padding:16px 16px 18px">
+                <span style="display:flex;gap:6px;align-items:center;min-height:20px">
+                  <span style="display:flex;gap:6px;align-items:center;"><span style="display:none;font-size:11px;color:#53585B"></span><span style="font-size:11px;border:1px solid #D6D6D6;padding:2px 6px">Street</span><span style="font-size:11px;border:1px solid #D6D6D6;padding:2px 6px">Track</span></span>
+                  <span style="font-size:12px;font-weight:600;display:none"></span>
+                </span>
+                <a href="#" style="font-size:16px;font-weight:600;line-height:1.35;min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">Tecna coilovers 90–05 Miata</a>
+                <span style="margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:16px;font-weight:600;">Build yours</span><s style="font-size:14px;color:#8C9292;display:none"><span class="sr-only">Was </span></s></span></span>
+              </span>
+            </div></li><li style="display:flex"><div class="cb qk" style="flex:1;display:flex;flex-direction:column;background:#fff;border:1px solid #E4E4E4">
+              <span style="position:relative;display:block;aspect-ratio:1;background:#F7F7F7;overflow:hidden">
+                <a href="#" style="display:block;width:100%;height:100%"><img src="assets/ec0aa8a3b614fb947e99029a58b8282a.png" alt="Stage 1 brake kit 2016+ ND" style="width:100%;height:100%;display:block;object-fit:contain;padding:8%;box-sizing:border-box;transition:opacity .3s"></a>
+                <span style="background:#FC4F00;color:#0E0F11;position:absolute;right:12px;top:12px;border-radius:999px;padding:5px 10px;font-size:10px;font-weight:700;letter-spacing:.03em;text-transform:uppercase">Sale</span>
+                <!-- quick add bar: shows on card hover (Criquet); kits get Configure -> product page -->
+                <button type="button" class="qk-bar" style="">Quick add +</button>
+                <a href="#" class="qk-bar" style="display:none"></a>
+                <!-- quick add panel: one option at a time, replaces the bar; the last pick adds to cart -->
+                <span class="qk-pan" role="group" aria-label="Choose options" style="display:none">
+                  <span class="qk-hd"><button type="button" class="qk-ic" aria-label="Back" style="">←</button><span class="qk-h"></span><span class="qk-n"></span><button type="button" class="qk-ic" aria-label="Close">×</button></span>
+                  <span class="qk-g"></span>
+                </span>
+              </span>
+              <span style="flex:1;display:flex;flex-direction:column;gap:10px;padding:16px 16px 18px">
+                <span style="display:flex;gap:6px;align-items:center;min-height:20px">
+                  <span style="display:flex;gap:6px;align-items:center;"><span style="display:none;font-size:11px;color:#53585B"></span></span>
+                  <span style="font-size:12px;font-weight:600;display:none"></span>
+                </span>
+                <a href="#" style="font-size:16px;font-weight:600;line-height:1.35;min-height:2.7em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">Stage 1 brake kit 2016+ ND</a>
+                <span style="margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="display:flex;align-items:baseline;gap:8px"><span style="font-size:16px;font-weight:600;color:#C2410C">$599</span><s style="font-size:14px;color:#8C9292;"><span class="sr-only">Was </span>$649</s></span></span>
+              </span>
+            </div></li></ul></section>
+    <div style="margin-top:28px"><div class="el-lab"><b>B · Line-up card</b><code>.pc2.pc-fold</code><span>949 line-up</span></div></div>
+    <ul class="el-g" style="grid-template-columns:repeat(3,minmax(0,1fr))"><li class="lu-li"><a href="#" class="pc2 pc-fold" aria-label="6UL 15": From $199">
+            <span class="pc2-im"><img src="assets/1221005477e16edef8dd141dcf660111.png" alt="" style=""></span>
+            <span class="pc2-b">
+              
+              <span class="pc2-n">6UL 15"</span>
+              <span class="pc2-p">The original. Tilt cast and flow formed, 550 kg load rated, eight widths.</span>
+              <span class="pc2-f"><span class="pc-price">From $199</span><span class="pc-cta">Shop 15" →</span></span>
+            </span>
+          </a></li><li class="lu-li"><a href="#" class="pc2 pc-fold" aria-label="Coto 18": From $369">
+            <span class="pc2-im"><img src="assets/c3a0b0fc51bc6c149bb0409690725e4e.png" alt="" style=""></span>
+            <span class="pc2-b">
+              
+              <span class="pc2-n">Coto 18"</span>
+              <span class="pc2-p">Ten spokes, 760 kg JWL rated, clears 14" 6-piston brakes.</span>
+              <span class="pc2-f"><span class="pc-price">From $369</span><span class="pc-cta">Shop Coto →</span></span>
+            </span>
+          </a></li></ul>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Shop by card</h2><p>One dark card, three image types: product cutout, brand emblem, generation badge. Title in Barlow Condensed, count in JetBrains Mono.</p>
+    <div class="el-lab"><b>Shop by card</b><code>.sb-card</code><span>Shop by Category / Car / Year, both brands</span></div>
+    <div class="el-g" style="grid-template-columns:repeat(4,minmax(0,1fr))"><a href="#" class="sb-card" style="width:100%;aspect-ratio:4/5;background-color:#1A1C1F;background-image:radial-gradient(circle at 50% 40%,rgba(237,233,223,.16),rgba(237,233,223,0) 58%),linear-gradient(rgba(237,233,223,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(237,233,223,.06) 1px,transparent 1px);background-size:100% 100%,48px 48px,48px 48px">
+            <img src="assets/4c8ebce211b82f6769f8c38f9697bff9.png" alt="" style="object-fit:contain;padding:36px 30px 120px;box-sizing:border-box;filter:drop-shadow(0 18px 24px rgba(0,0,0,.45))">
+            <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.6),rgba(14,15,17,0) 40%)"></span><span class="mono" style="position:absolute;left:24px;top:20px;font-size:10px;color:#8C9292;display:none">Photo to come</span>
+            <span class="sb-lab" style="color:#FFFFFF"><span><span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1">Suspension</span><span class="mono" style="display:block;margin-top:8px;font-size:11px;letter-spacing:.06em;opacity:.6">81 products</span></span><span aria-hidden="true" style="font-size:22px">→</span></span>
+          </a><a href="#" class="sb-card" style="width:100%;aspect-ratio:4/5;background-color:#1A1C1F;background-image:radial-gradient(circle at 50% 40%,rgba(237,233,223,.16),rgba(237,233,223,0) 58%),linear-gradient(rgba(237,233,223,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(237,233,223,.06) 1px,transparent 1px);background-size:100% 100%,48px 48px,48px 48px">
+            <img src="data:image/svg+xml,%3Csvg fill=%22%23EDE9DF%22 role=%22img%22 viewBox=%220 0 24 24%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cpath d=%22M11.999 12.876c-.036 0-.105-.046-.222-.26a7.531 7.531 0 00-1.975-2.353A8.255 8.255 0 007.7 9.065a17.945 17.945 0 00-.345-.136c-1.012-.4-2.061-.813-3.035-1.377A8.982 8.982 0 014 7.362c.194-.34.42-.665.67-.962a6.055 6.055 0 011.253-1.131 7.126 7.126 0 011.618-.806c1.218-.434 2.677-.647 4.458-.649 1.783.002 3.241.215 4.459.65a7.097 7.097 0 011.619.805c.471.319.892.699 1.253 1.13.25.298.475.623.67.963-.103.064-.212.129-.32.192-.976.564-2.023.977-3.037 1.376l-.345.136a8.26 8.26 0 00-2.1 1.198 7.519 7.519 0 00-1.975 2.354c-.117.213-.187.259-.224.259m0 7.072c-1.544-.002-2.798-.129-3.83-.387-1.013-.252-1.855-.64-2.576-1.188a5.792 5.792 0 01-1.392-1.537 7.607 7.607 0 01-.81-1.768 10.298 10.298 0 01-.467-2.983c0-.674.047-1.313.135-1.901 1.106.596 2.153.895 3.08 1.16l.215.06c1.29.371 2.314.857 3.135 1.488.475.368.89.793 1.23 1.264.369.508.663 1.088.877 1.725.096.289.2.468.403.468.207 0 .308-.18.405-.468a6.124 6.124 0 012.107-2.988c.82-.632 1.845-1.118 3.135-1.489l.216-.06c.926-.265 1.973-.564 3.078-1.16.09.589.136 1.227.136 1.9 0 .458-.046 1.664-.465 2.984a7.626 7.626 0 01-.809 1.768 5.789 5.789 0 01-1.396 1.537c-.723.548-1.565.936-2.574 1.188-1.035.258-2.288.385-3.833.387m9.692-14.556c-1.909-2.05-4.99-2.99-9.692-2.995-4.7.005-7.781.944-9.69 2.994C.89 6.913 0 9.018 0 11.874c0 1.579.39 5.6 3.564 7.676 1.9 1.242 4.354 2.046 8.435 2.052 4.083-.006 6.536-.81 8.437-2.052C23.609 17.474 24 13.452 24 11.874c0-2.848-.897-4.968-2.31-6.483Z%22/%3E%3C/svg%3E" alt="" style="object-fit:contain;padding:26% 24% 40%;box-sizing:border-box">
+            <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.6),rgba(14,15,17,0) 40%)"></span><span class="mono" style="position:absolute;left:24px;top:20px;font-size:10px;color:#8C9292;display:none">Photo to come</span>
+            <span class="sb-lab" style="color:#FFFFFF"><span><span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1">Mazda</span><span class="mono" style="display:block;margin-top:8px;font-size:11px;letter-spacing:.06em;opacity:.6">226 products</span></span><span aria-hidden="true" style="font-size:22px">→</span></span>
+          </a><a href="#" class="sb-card" style="width:100%;aspect-ratio:4/5;background-color:#1A1C1F;background-image:radial-gradient(circle at 50% 40%,rgba(237,233,223,.16),rgba(237,233,223,0) 58%),linear-gradient(rgba(237,233,223,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(237,233,223,.06) 1px,transparent 1px);background-size:100% 100%,48px 48px,48px 48px">
+            <img src="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%22-6 -6 105.1 97.9%22%3E%3Cpath d=%22M0.0 85.9L0.0 0.0L17.7 0.0L25.6 41.2L25.6 0.0L42.2 0.0L42.2 85.9L25.4 85.9L16.8 43.0L16.8 85.9ZM47.5 85.9L55.8 0.0L84.9 0.0L93.1 85.9L76.8 85.9L75.6 72.1L65.2 72.1L64.2 85.9ZM66.5 58.3L74.3 58.3L70.5 14.6L69.7 14.6Z%22 fill=%22%23EDE9DF%22/%3E%3C/svg%3E" alt="" style="object-fit:contain;padding:26% 24% 40%;box-sizing:border-box">
+            <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.6),rgba(14,15,17,0) 40%)"></span><span class="mono" style="position:absolute;left:24px;top:20px;font-size:10px;color:#8C9292;display:none">Photo to come</span>
+            <span class="sb-lab" style="color:#FFFFFF"><span><span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:30px;line-height:1">NA · 1990–97</span><span class="mono" style="display:block;margin-top:8px;font-size:11px;letter-spacing:.06em;opacity:.6">182 products</span></span><span aria-hidden="true" style="font-size:22px">→</span></span>
+          </a></div>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Content cards</h2><p>White cards with the same #E2DED4 border. No folded corner on these (client asked for it off).</p>
+    <div class="el-g" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div><div class="el-lab"><b>Article card</b><code>.bl-c</code><span>Tech guide / blog</span></div><ul><li><a class="bl-c" href="https://949racing.com/supermiata/tech-info/tecna-vs-xida/" target="_blank" rel="noopener"><span class="bl-im"><img src="assets/681f3812dec074144fa78f477e322763.jpg" alt="" loading="lazy"></span><span class="bl-b"><span class="bl-m"><span class="pc-k bl-tag">Suspension</span><span class="pc-k">Explainer</span></span><span class="bl-t">Tecna or Xida?</span><span class="bl-p">What a shock absorber really does, and how that decides between Tecna and Xida for your car.</span><span class="pc-cta bl-r">Read article →</span></span></a></li></ul></div>
+      <div><div class="el-lab"><b>Review card</b><code>.rv-q</code><span>Google, forum quotes</span></div><ul class="rv-rail" style="transform:none;display:block"><li class="rv-li"><figure class="rv-c rv-q"><span class="rv-st" role="img" aria-label="5 out of 5 stars"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg></span><blockquote class="rv-t">If i could give them 10 stars I would. Ordered the tecna coilovers for our nd miata.</blockquote><figcaption class="rv-f"><span class="rv-who">Justin B</span><a class="pc-k rv-src" href="https://maps.google.com/?cid=10273336180482276750" target="_blank" rel="noopener">Google review · 6 months ago ↗</a></figcaption></figure></li></ul><div style="margin-top:16px"><div class="el-lab"><b>Rating chip</b><code>.rv-rt</code><span>Next to the reviews heading</span></div></div><a class="rv-rt" href="https://maps.google.com/?cid=10273336180482276750" target="_blank" rel="noopener"><span class="rv-rn">4.7</span><span class="rv-st" role="img" aria-label="4.7 out of 5 stars"><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg><svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 9.5l7.1-.6z"/></svg></span><span class="pc-k">23 Google reviews ↗</span></a></div>
+      <div><div class="el-lab"><b>Video review card</b><code>.rv-v</code><span>YouTube reviews</span></div><ul class="rv-rail" style="transform:none;display:block"><li class="rv-li"><a class="rv-c rv-v" href="https://www.youtube.com/watch?v=rGA7oavriMs" target="_blank" rel="noopener"><span class="rv-im"><img src="assets/fc1f3d30c5833d0b0ee58d9e1891206d.jpg" alt="" loading="lazy"><span class="rv-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg></span></span><span class="rv-b"><span class="pc-k rv-ch">Zygrene</span><span class="rv-vt">2021 Mazda ND2 Miata (949 Racing) Review</span><span class="pc-k">YouTube · 4 months ago</span></span></a></li></ul></div>
+    </div>
+  </section>
+
+  <section class="el-sec"><h2 class="anton">Banners and rows</h2><p>The 50/50 image pair, the value strip item and the FAQ row.</p>
+    <div class="el-lab"><b>50/50 image pair</b><code>.duo</code><span>Tech guide + 949 wheels (SuperMiata), two brands (949)</span></div>
+    <section class="duo" aria-label="Our two brands" style="margin-top:0;display:grid;grid-template-columns:1fr 1fr">
+    <a href="#">
+      <img src="assets/d7dfc0c66dfc4511cd4c977d412a8dc2.jpg" alt="SuperMiata Miata on track" style="object-fit:cover;object-position:30% 50%">
+      <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.7),rgba(14,15,17,0) 50%)"></span>
+      <span class="dl"><span><span class="mono" style="display:block;font-size:11px;color:#C9CBC9;margin-bottom:8px">SuperMiata</span><span class="anton dh" style="font-size:40px;line-height:.98">Everything<br>for the Miata</span></span><span class="cond" style="font-size:15px;border-bottom:1px solid #EDE9DF">Shop SuperMiata →</span></span>
+    </a>
+    <a href="#">
+      <img src="assets/f9498812a01c0a098473b3d39849d0d1.jpg" alt="949 Racing 6UL-MF forged wheel" style="object-fit:cover;object-position:50% 50%">
+      <span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(to top,rgba(14,15,17,.7),rgba(14,15,17,0) 50%)"></span>
+      <span class="dl"><span><span class="mono" style="display:block;font-size:11px;color:#C9CBC9;margin-bottom:8px">949 Racing</span><span class="anton dh" style="font-size:40px;line-height:.98">Wheels built<br>to be raced</span></span><span class="cond" style="font-size:15px;border-bottom:1px solid #EDE9DF">Shop wheels →</span></span>
+    </a>
+  </section>
+    <div class="el-g" style="grid-template-columns:1fr 1fr;margin-top:24px">
+      <div><div class="el-lab"><b>Value strip item</b><code>.vs-i</code><span>Above the footer</span></div><div style="padding:20px 24px;background:#fff;border:1px solid #E2DED4"><a href="#" class="vs-i"><span class="vs-ic"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4"></path></svg></span><span style="display:flex;flex-direction:column;gap:4px"><span class="vs-t">Lifetime structural warranty</span><span class="vs-s">Gen 5–6 wheels, against cracks or fractures</span></span></a></div></div>
+      <div><div class="el-lab"><b>FAQ row</b><code>.fq-b</code><span>Questions, answered</span></div><div style="padding:8px 24px;background:#fff;border:1px solid #E2DED4"><div style="border-top:1px solid #0E0F11"><div style="border-bottom:1px solid #C9CBC9"><button type="button" class="fq-b" style="font-size:18px"><span>Which wheels fit my car?</span><span class="fq-i" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 1v10M1 6h10"></path></svg></span></button></div></div></div></div>
+    </div>
+  </section>
+</div>
+
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
